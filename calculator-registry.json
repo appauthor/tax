@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "siteOrigin": "https://www.taxyou.co.kr",
-  "reviewedAt": "2026-11-26",
+  "reviewedAt": "2026-12-01",
   "hubs": [
     {
       "file": "index.html",
@@ -80,6 +80,12 @@
           "name": "지역별 아파트 실거래가 순위",
           "icon": "building-2",
           "description": "한국부동산원 2026년 8월 아파트 매매 실거래 중위가격으로 17개 시도를 순위화하고 내 거래의 ㎡당 가격과 비교합니다."
+        },
+        {
+          "file": "regional-housing-affordability-rank.html",
+          "name": "시도별 주택구입부담지수(K-HAI) 순위",
+          "description": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요.",
+          "icon": "building-2"
         },
         {
           "file": "irp-fee-rank.html",
@@ -326,6 +332,12 @@
           "name": "부가세 계산기",
           "icon": "receipt-text",
           "description": "공급가액·부가세·합계금액을 10% 세율로 계산하고 역산과 원 미만 표시 방식을 확인합니다."
+        },
+        {
+          "file": "closure-residual-vat-calculator.html",
+          "name": "폐업 잔존재화 부가세 계산기",
+          "description": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다.",
+          "icon": "receipt-text"
         },
         {
           "file": "deemed-input-tax-credit-calculator.html",

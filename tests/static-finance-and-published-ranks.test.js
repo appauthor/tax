@@ -4,6 +4,8 @@ const ranks = require('../scripts/published-rank-math');
 const management = require('../src/data/apartment-management-fees.json');
 const ev = require('../src/data/ev-subsidies.json');
 const tuition = require('../src/data/university-tuition.json');
+const affordability = require('../src/data/housing-affordability-index.json');
+const closureVat = require('../scripts/closure-residual-vat-math');
 
 const card = { salary: 50000000, children: '0', card: 15000000, debit: 5000000 };
 assert.equal(cardDeduction(card).deduction, 1875000);
@@ -95,4 +97,60 @@ assert.equal(filtered.matches, 1);
 assert.equal(filtered.visible[0].name, '연세대학교');
 assert.equal(ranks.tuition({ ...school, order: 'low' }, tuition).first.value, 762435.9);
 
-console.log('STATIC_FINANCE_AND_PUBLISHED_RANKS_VALID tools=8');
+const periods = affordability.quarters.map(([quarter]) => quarter);
+assert.deepEqual(periods, ['2024-Q3', '2024-Q4', '2025-Q1', '2025-Q2', '2025-Q3', '2025-Q4', '2026-Q1', '2026-Q2']);
+assert.equal(new Set(affordability.regions).size, 18);
+assert.equal(affordability.regions[0], '전국');
+for (const [, values] of affordability.quarters) {
+    assert.equal(values.length, 18);
+    assert.ok(values.every(value => Number.isInteger(value) && value > 0));
+}
+const haiQuery = { quarter: '2026-Q2', region: '서울', comparison: '전국' };
+const hai = ranks.housingAffordability(haiQuery, affordability);
+assert.equal(hai.rows.length, 17);
+assert.deepEqual(hai.selected, { name: '서울', rank: 1, value: 1853, yearChange: 319 });
+assert.equal(hai.national, 618);
+assert.equal(hai.rows.at(-1).name, '전남');
+assert.deepEqual(hai.history[0], ['2026-Q2', 1853, 618]);
+assert.equal(hai.history.length, 8);
+const older = ranks.housingAffordability({ quarter: '2025-Q3', region: '부산', comparison: '서울' }, affordability);
+assert.deepEqual(older.history[0], ['2025-Q3', 594, 1552]);
+assert.equal(older.history.length, 5);
+assert.throws(() => ranks.housingAffordability({ ...haiQuery, comparison: '서울' }, affordability), /서로 다른/);
+assert.throws(() => ranks.housingAffordability({ ...haiQuery, quarter: '2024-Q4' }, affordability), /전년/);
+const tieValues = affordability.quarters.at(-1)[1].map(value => value === 974 ? 1853 : value);
+const ties = ranks.housingAffordability(haiQuery, {
+    ...affordability, quarters: [...affordability.quarters.slice(0, -1), ['2026-Q2', tieValues]]
+});
+assert.deepEqual(ties.rows.slice(0, 3).map(row => row.rank), [1, 1, 3]);
+
+const equipment = { name: '냉장고', type: 'equipment', status: 'included', acquiredOn: '2025-07-10', purchase: 4000000 };
+const inventory = { name: '재고', type: 'inventory', status: 'included', marketValues: [500000, 500000] };
+const closure = { firstDate: '2026-12-31', secondDate: '2027-01-01', items: [equipment, inventory] };
+const yearBoundary = closureVat.calculate(closure);
+assert.deepEqual(yearBoundary.totals.map(({ base, vat }) => [base, vat]), [[2500000, 250000], [1500000, 150000]]);
+assert.equal(yearBoundary.vatDifference, -100000);
+assert.deepEqual(yearBoundary.rows[0].scenarios.map(({ elapsed }) => elapsed), [2, 3]);
+const halfYear = closureVat.calculate({
+    firstDate: '2026-06-30', secondDate: '2026-07-01',
+    items: [{ ...equipment, acquiredOn: '2026-06-30' }, { ...inventory, marketValues: [1, 0] }]
+});
+assert.deepEqual(halfYear.totals.map(({ vat }) => vat), [400000.1, 300000]);
+assert.equal(halfYear.vatDifference, -100000.1);
+const caps = closureVat.calculate({
+    firstDate: '2026-06-30', secondDate: '2026-07-01',
+    items: [{ ...equipment, acquiredOn: '2024-07-01' }, { ...equipment, type: 'building', acquiredOn: '2016-07-01' }]
+});
+assert.deepEqual(caps.totals.map(({ vat }) => vat), [120000, 0]);
+assert.deepEqual(closureVat.calculate({
+    ...closure, secondDate: '', items: [{ ...equipment, status: 'unknown' }, { ...inventory, status: 'outside' }]
+}).totals, [{ date: '2026-12-31', base: 0, vat: 0 }]);
+assert.equal(closureVat.calculate({ ...closure, items: [{ ...equipment, status: 'unknown' }] }).unresolved, 1);
+assert.throws(() => closureVat.calculate({ ...closure, firstDate: '2026-02-29' }), /정확히/);
+assert.throws(() => closureVat.calculate({ ...closure, firstDate: '2028-01-01' }), /2027년/);
+assert.throws(() => closureVat.calculate({ ...closure, items: [{ ...equipment, acquiredOn: '2027-01-01' }] }), /모든 비교 폐업일/);
+assert.throws(() => closureVat.calculate({ ...closure, items: [{ ...inventory, marketValues: [0, NaN] }] }), /2안 시가/);
+assert.throws(() => closureVat.calculate({ ...closure, items: [{ ...equipment, purchase: -1 }] }), /0원부터/);
+assert.throws(() => closureVat.calculate({ ...closure, items: new Array(31).fill(equipment) }), /30개/);
+
+console.log('STATIC_FINANCE_AND_PUBLISHED_RANKS_VALID tools=10');

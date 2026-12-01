@@ -131,7 +131,7 @@
         "name": "이용 안내",
         "url": "https://www.taxyou.co.kr/about.html",
         "description": "택스유 세금·금융 계산기와 순위·비교 도구의 선택 방법, 결과 저장·공유, 신고·신청 가이드에서 준비자료를 확인하는 방법을 안내합니다.",
-        "dateModified": "2026-11-19",
+        "dateModified": "2026-12-01",
         "inLanguage": "ko-KR",
         "isPartOf": {
           "@type": "WebSite",
@@ -256,6 +256,7 @@
       "deemed-input-tax-credit-calculator.html",
       "simple-standard-expense-rate-calculator.html",
       "sincere-filing-verification-calculator.html",
+      "closure-residual-vat-calculator.html",
       "business-car-depreciation-calculator.html",
       "daily-worker-income-tax-calculator.html",
       "./#benefitTaxCalculators",
@@ -312,6 +313,7 @@
       "salary-rank.html",
       "savings-rate-rank.html",
       "mortgage-rate-rank.html",
+      "regional-housing-affordability-rank.html",
       "regional-apartment-transaction-price-rank.html",
       "tax-rank.html",
       "net-worth-rank.html",
@@ -408,7 +410,7 @@
     "inlineScriptSha256": [
       "0a6c0ba9bc903f799a7f1e3981fa1bff5f7827f58a33ed1ea80d98b507052ccd"
     ],
-    "visibleTextSha256": "9fbdb455270a0ef52cdcd1c050af490561ca939585554e25e58fe0513db4b35a"
+    "visibleTextSha256": "b7b67ece5e1d8f993833ff4185e979284d39025113af47fb28c4007e63228368"
   },
   "acquisition-tax.html": {
     "title": "아파트 취득세 계산기 | 취득가액·주택 수·면적별 예상세액",
@@ -6894,6 +6896,306 @@
 
     ],
     "visibleTextSha256": "7ed17eb8edf0cdb81f652536cad168296a81fff9087f5af5f1b724640eed08ad"
+  },
+  "closure-residual-vat-calculator.html": {
+    "title": "폐업 잔존재화 부가세 계산기 | 폐업일별 세액 비교 - TaxYou",
+    "canonical": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html",
+    "meta": [
+      {
+        "type": "name",
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "type": "name",
+        "key": "google-adsense-account",
+        "content": "ca-pub-2407866838876740"
+      },
+      {
+        "type": "property",
+        "key": "og:image",
+        "content": "https://www.taxyou.co.kr/images/og/closure-residual-vat-calculator.png"
+      },
+      {
+        "type": "property",
+        "key": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "type": "property",
+        "key": "og:image:width",
+        "content": "512"
+      },
+      {
+        "type": "property",
+        "key": "og:image:height",
+        "content": "512"
+      },
+      {
+        "type": "property",
+        "key": "og:image:alt",
+        "content": "닫힌 가게, 남은 재고 상자와 두 장의 달력을 그린 폐업 잔존재화 부가세 계산기 일러스트"
+      },
+      {
+        "type": "name",
+        "key": "description",
+        "content": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다."
+      },
+      {
+        "type": "name",
+        "key": "author",
+        "content": "앱틀리에 편집팀"
+      },
+      {
+        "type": "name",
+        "key": "robots",
+        "content": "index, follow"
+      },
+      {
+        "type": "name",
+        "key": "theme-color",
+        "content": "#ffffff"
+      },
+      {
+        "type": "property",
+        "key": "og:type",
+        "content": "website"
+      },
+      {
+        "type": "property",
+        "key": "og:locale",
+        "content": "ko_KR"
+      },
+      {
+        "type": "property",
+        "key": "og:site_name",
+        "content": "TaxYou"
+      },
+      {
+        "type": "property",
+        "key": "og:title",
+        "content": "폐업 잔존재화 부가세 계산기 | 폐업일별 세액 비교 - TaxYou"
+      },
+      {
+        "type": "property",
+        "key": "og:description",
+        "content": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다."
+      },
+      {
+        "type": "property",
+        "key": "og:url",
+        "content": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html"
+      },
+      {
+        "type": "name",
+        "key": "twitter:card",
+        "content": "summary"
+      },
+      {
+        "type": "name",
+        "key": "twitter:title",
+        "content": "폐업 잔존재화 부가세 계산기 | 폐업일별 세액 비교 - TaxYou"
+      },
+      {
+        "type": "name",
+        "key": "twitter:description",
+        "content": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다."
+      },
+      {
+        "type": "name",
+        "key": "twitter:image",
+        "content": "https://www.taxyou.co.kr/images/og/closure-residual-vat-calculator.png"
+      },
+      {
+        "type": "name",
+        "key": "twitter:image:alt",
+        "content": "닫힌 가게, 남은 재고 상자와 두 장의 달력을 그린 폐업 잔존재화 부가세 계산기 일러스트"
+      }
+    ],
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "폐업 잔존재화 부가세 계산기",
+        "url": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html",
+        "description": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "image": "https://www.taxyou.co.kr/images/og/business-car-depreciation-calculator.png"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TaxYou",
+            "item": "https://www.taxyou.co.kr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "세금 계산기",
+            "item": "https://www.taxyou.co.kr/#calculatorMenu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "사업자 세금",
+            "item": "https://www.taxyou.co.kr/#businessTaxCalculators"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "폐업 잔존재화 부가세 계산기",
+            "item": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html"
+          }
+        ]
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "폐업 잔존재화 부가세 계산기"
+      },
+      {
+        "tag": "h2",
+        "text": "폐업 예정일과 남을 품목 입력"
+      },
+      {
+        "tag": "h2",
+        "text": "재고 시가와 감가상각자산 취득가액을 구분하세요"
+      },
+      {
+        "tag": "h2",
+        "text": "12월 31일과 1월 1일을 비교하는 계산 예시"
+      },
+      {
+        "tag": "h2",
+        "text": "신고 전에 품목별로 확인할 자료"
+      },
+      {
+        "tag": "h3",
+        "text": "폐업일 재고 목록"
+      },
+      {
+        "tag": "h3",
+        "text": "취득 세금계산서와 신고 내역"
+      },
+      {
+        "tag": "h3",
+        "text": "폐업 확정신고"
+      },
+      {
+        "tag": "h2",
+        "text": "자주 묻는 질문"
+      },
+      {
+        "tag": "h2",
+        "text": "공식 근거와 관련 계산기"
+      }
+    ],
+    "links": [
+      "#pageContent",
+      "author.html",
+      "./#calculatorMenu",
+      "ranking.html",
+      "filing-guides.html",
+      "about.html",
+      "guide.html",
+      "blog.html",
+      "./",
+      "./#calculatorMenu",
+      "./#businessTaxCalculators",
+      "#closureVatRules",
+      "#closureVatExample",
+      "#closureVatFAQ",
+      "https://www.law.go.kr/법령/부가가치세법/제10조",
+      "https://www.law.go.kr/법령/부가가치세법/제5조",
+      "https://www.law.go.kr/법령/부가가치세법/제30조",
+      "https://www.law.go.kr/법령/부가가치세법/제29조",
+      "https://www.law.go.kr/법령/부가가치세법시행령/제66조",
+      "https://nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2448&amp;nttSn=1393",
+      "https://taxlaw.nts.go.kr/qt/USEQTA002P.do?ntstDcmId=200000000000001498",
+      "vat-calculator.html",
+      "commercial-lease-premium-tax-calculator.html",
+      "deemed-input-tax-credit-calculator.html",
+      "author.html",
+      "methodology.html",
+      "faq.html",
+      "editorial-policy.html",
+      "./#calculationStandards",
+      "privacy.html",
+      "./#contactInfo"
+    ],
+    "assets": [
+      {
+        "tag": "script",
+        "attributes": {
+          "async": true,
+          "src": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407866838876740",
+          "crossorigin": "anonymous"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "defer": true,
+          "src": "https://unpkg.com/lucide@1.75.0/dist/umd/lucide.min.js"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "stylesheet",
+          "href": "style.css?v=20260817-ui-consistency"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/common.js"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/closure-residual-vat-math.js"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/export-report.js?v=20261118-report-loading"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/calculator-page.js"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/closure-residual-vat-calculator.js"
+        }
+      }
+    ],
+    "inlineScriptSha256": [
+
+    ],
+    "visibleTextSha256": "0ab8f371c52953e1430f3f8aad55b88d52e52beab01af356eae29d8309ae5c72"
   },
   "commercial-lease-deposit-calculator.html": {
     "title": "상가 환산보증금 계산기 | 상가임대차보호법 지역별 한도 - TaxYou",
@@ -20925,372 +21227,378 @@
           {
             "@type": "ListItem",
             "position": 27,
+            "name": "폐업 잔존재화 부가세 계산기",
+            "url": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
             "name": "의제매입세액공제 계산기",
             "url": "https://www.taxyou.co.kr/deemed-input-tax-credit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 29,
             "name": "간이과세·일반과세 비교 계산기",
             "url": "https://www.taxyou.co.kr/simplified-vs-general-vat-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 30,
             "name": "프리랜서·개인사업자 세금 비교 계산기",
             "url": "https://www.taxyou.co.kr/freelancer-business-tax-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 31,
             "name": "종합소득세 계산기",
             "url": "https://www.taxyou.co.kr/comprehensive-income-tax-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 32,
             "name": "상가 권리금 세금 계산기",
             "url": "https://www.taxyou.co.kr/commercial-lease-premium-tax-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 33,
             "name": "단순·기준경비율 판정 계산기",
             "url": "https://www.taxyou.co.kr/simple-standard-expense-rate-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 33,
+            "position": 34,
             "name": "성실신고확인대상자 판정 계산기",
             "url": "https://www.taxyou.co.kr/sincere-filing-verification-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 34,
+            "position": 35,
             "name": "개인사업자·법인 절세 분기점 계산기",
             "url": "https://www.taxyou.co.kr/sole-proprietor-vs-corporation-tax-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 35,
+            "position": 36,
             "name": "개인사업자 건강보험료 비교 계산기",
             "url": "https://www.taxyou.co.kr/sole-proprietor-health-insurance-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 36,
+            "position": 37,
             "name": "일용직 소득세 계산기",
             "url": "https://www.taxyou.co.kr/daily-worker-income-tax-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 37,
+            "position": 38,
             "name": "업무용승용차 감가상각비 이월 계산기",
             "url": "https://www.taxyou.co.kr/business-car-depreciation-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 38,
+            "position": 39,
             "name": "자동차 취등록세 계산기",
             "url": "https://www.taxyou.co.kr/vehicle-acquisition-tax-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 39,
+            "position": 40,
             "name": "자동차세·연납 계산기",
             "url": "https://www.taxyou.co.kr/vehicle-tax-prepayment-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 40,
+            "position": 41,
             "name": "근로장려금 계산기",
             "url": "https://www.taxyou.co.kr/earned-income-credit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 41,
+            "position": 42,
             "name": "자녀장려금 계산기",
             "url": "https://www.taxyou.co.kr/child-tax-credit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 42,
+            "position": 43,
             "name": "주식 평단가 계산기",
             "url": "https://www.taxyou.co.kr/stock-average-price-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 43,
+            "position": 44,
             "name": "복리 계산기",
             "url": "https://www.taxyou.co.kr/compound-interest-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 44,
+            "position": 45,
             "name": "주식 수익률 계산기",
             "url": "https://www.taxyou.co.kr/stock-return-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 45,
+            "position": 46,
             "name": "XIRR 계산기",
             "url": "https://www.taxyou.co.kr/xirr-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 46,
+            "position": 47,
             "name": "배당금 계산기",
             "url": "https://www.taxyou.co.kr/dividend-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 47,
+            "position": 48,
             "name": "예금·적금 이자 계산기",
             "url": "https://www.taxyou.co.kr/savings-interest-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 48,
+            "position": 49,
             "name": "환전수수료 계산기",
             "url": "https://www.taxyou.co.kr/currency-exchange-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 49,
+            "position": 50,
             "name": "은퇴자금 계산기",
             "url": "https://www.taxyou.co.kr/retirement-fund-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 50,
+            "position": 51,
             "name": "리밸런싱 계산기",
             "url": "https://www.taxyou.co.kr/portfolio-rebalancing-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 51,
+            "position": 52,
             "name": "채권 만기수익률 계산기",
             "url": "https://www.taxyou.co.kr/bond-yield-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 52,
+            "position": 53,
             "name": "미국주식 원화 수익률 계산기",
             "url": "https://www.taxyou.co.kr/us-stock-krw-return-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 53,
+            "position": 54,
             "name": "ETF 총보수·실부담비용 계산기",
             "url": "https://www.taxyou.co.kr/etf-cost-comparison-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 54,
+            "position": 55,
             "name": "예금 중도해지 vs 예금담보대출 계산기",
             "url": "https://www.taxyou.co.kr/deposit-break-vs-pledge-loan-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 55,
+            "position": 56,
             "name": "예금자보호 한도 계산기",
             "url": "https://www.taxyou.co.kr/deposit-protection-limit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 56,
+            "position": 57,
             "name": "전월세 전환율 계산기",
             "url": "https://www.taxyou.co.kr/rent-conversion-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 57,
+            "position": 58,
             "name": "청약가점 계산기",
             "url": "https://www.taxyou.co.kr/subscription-score-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 58,
+            "position": 59,
             "name": "서울 부동산 중개보수 계산기",
             "url": "https://www.taxyou.co.kr/brokerage-fee-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 59,
+            "position": 60,
             "name": "상가 환산보증금 계산기",
             "url": "https://www.taxyou.co.kr/commercial-lease-deposit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 60,
+            "position": 61,
             "name": "HUG 전세보증금 반환보증료 계산기",
             "url": "https://www.taxyou.co.kr/hug-jeonse-guarantee-fee-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 61,
+            "position": 62,
             "name": "전세보증금 갱신 인상률 계산기",
             "url": "https://www.taxyou.co.kr/jeonse-renewal-increase-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 62,
+            "position": 63,
             "name": "퇴직금 계산기",
             "url": "https://www.taxyou.co.kr/severance-pay-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 63,
+            "position": 64,
             "name": "연봉 실수령액 계산기",
             "url": "https://www.taxyou.co.kr/net-salary-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 64,
+            "position": 65,
             "name": "주휴수당 계산기",
             "url": "https://www.taxyou.co.kr/weekly-holiday-pay-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 65,
+            "position": 66,
             "name": "실업급여 계산기",
             "url": "https://www.taxyou.co.kr/unemployment-benefit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 66,
+            "position": 67,
             "name": "연차 발생일수·연차수당 계산기",
             "url": "https://www.taxyou.co.kr/annual-leave-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 67,
+            "position": 68,
             "name": "육아휴직 급여 계산기",
             "url": "https://www.taxyou.co.kr/parental-leave-benefit-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 68,
+            "position": 69,
             "name": "국민연금 수령액 비교 계산기",
             "url": "https://www.taxyou.co.kr/national-pension-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 69,
+            "position": 70,
             "name": "부모님 건강보험 피부양자 계산기",
             "url": "https://www.taxyou.co.kr/health-insurance-dependent-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 70,
+            "position": 71,
             "name": "국민연금 추납 계산기",
             "url": "https://www.taxyou.co.kr/national-pension-buyback-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 71,
+            "position": 72,
             "name": "연장·야간·휴일근로수당 계산기",
             "url": "https://www.taxyou.co.kr/overtime-pay-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 72,
+            "position": 73,
             "name": "DC형 퇴직연금 부담금 계산기",
             "url": "https://www.taxyou.co.kr/dc-retirement-contribution-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 73,
+            "position": 74,
             "name": "중도 입사·퇴사 월급 일할계산기",
             "url": "https://www.taxyou.co.kr/prorated-salary-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 74,
+            "position": 75,
             "name": "휴업수당 계산기",
             "url": "https://www.taxyou.co.kr/shutdown-allowance-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 75,
+            "position": 76,
             "name": "대출 이자 계산기",
             "url": "https://www.taxyou.co.kr/loan-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 76,
+            "position": 77,
             "name": "주택담보대출 계산기",
             "url": "https://www.taxyou.co.kr/mortgage-loan-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 77,
+            "position": 78,
             "name": "LTV 계산기",
             "url": "https://www.taxyou.co.kr/ltv-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 78,
+            "position": 79,
             "name": "DTI 계산기",
             "url": "https://www.taxyou.co.kr/dti-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 79,
+            "position": 80,
             "name": "DSR 계산기",
             "url": "https://www.taxyou.co.kr/dsr-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 80,
+            "position": 81,
             "name": "마이너스통장 이자 계산기",
             "url": "https://www.taxyou.co.kr/overdraft-interest-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 81,
+            "position": 82,
             "name": "신용대출 이자 계산기",
             "url": "https://www.taxyou.co.kr/credit-loan-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 82,
+            "position": 83,
             "name": "전세대출 이자 계산기",
             "url": "https://www.taxyou.co.kr/jeonse-loan-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 83,
+            "position": 84,
             "name": "자동차 할부 계산기",
             "url": "https://www.taxyou.co.kr/auto-installment-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 84,
+            "position": 85,
             "name": "중도상환수수료 계산기",
             "url": "https://www.taxyou.co.kr/early-repayment-fee-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 85,
+            "position": 86,
             "name": "대출 갈아타기 계산기",
             "url": "https://www.taxyou.co.kr/loan-refinance-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 86,
+            "position": 87,
             "name": "신용카드 할부 수수료 계산기",
             "url": "https://www.taxyou.co.kr/card-installment-fee-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 87,
+            "position": 88,
             "name": "자동차보험 마일리지 환급금 계산기",
             "url": "https://www.taxyou.co.kr/auto-insurance-mileage-refund-calculator.html"
           },
           {
             "@type": "ListItem",
-            "position": 88,
+            "position": 89,
             "name": "신용카드 리볼빙 이자 계산기",
             "url": "https://www.taxyou.co.kr/revolving-interest-calculator.html"
           }
@@ -21429,6 +21737,10 @@
       {
         "tag": "h3",
         "text": "부가세 계산기"
+      },
+      {
+        "tag": "h3",
+        "text": "폐업 잔존재화 부가세 계산기"
       },
       {
         "tag": "h3",
@@ -21760,6 +22072,7 @@
       "family-property-bargain-sale-gift-tax-calculator.html",
       "inheritance-tax.html",
       "vat-calculator.html",
+      "closure-residual-vat-calculator.html",
       "deemed-input-tax-credit-calculator.html",
       "simplified-vs-general-vat-calculator.html",
       "freelancer-business-tax-calculator.html",
@@ -21877,7 +22190,7 @@
     "inlineScriptSha256": [
       "02db839d66c9a2a592979db35a3e50cdfe94c84acf7e992d18fc2187b2d48f34"
     ],
-    "visibleTextSha256": "25ce3abdbe6cb48ea2f51650ad9d6ce3bc5c04ce2d47d42bc33fbae2a59f9d78"
+    "visibleTextSha256": "f6a62ab8ce16e7fcf356b67468e2793241c9f22277962e25a6a0abb1e91a408d"
   },
   "inheritance-tax-filing-guide.html": {
     "title": "상속세 신고 방법 | 신고기한·제출서류·홈택스 접수 - TaxYou",
@@ -34463,7 +34776,7 @@
         "name": "순위·비교",
         "url": "https://www.taxyou.co.kr/ranking.html",
         "description": "공개 통계 기반 경제 순위, 입력한 생활비 조건 비교와 영업일 참고환율 변동률을 보여 주는 TaxYou 도구 모음입니다.",
-        "dateModified": "2026-11-24",
+        "dateModified": "2026-12-01",
         "inLanguage": "ko-KR",
         "isPartOf": {
           "@type": "WebSite",
@@ -34536,60 +34849,66 @@
             {
               "@type": "ListItem",
               "position": 11,
+              "name": "시도별 주택구입부담지수(K-HAI) 순위",
+              "url": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
               "name": "IRP 수수료 비교 순위",
               "url": "https://www.taxyou.co.kr/irp-fee-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 12,
+              "position": 13,
               "name": "지역별 미분양·준공 후 미분양 순위",
               "url": "https://www.taxyou.co.kr/regional-unsold-housing-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 13,
+              "position": 14,
               "name": "지역별 아파트 공용관리비 순위",
               "url": "https://www.taxyou.co.kr/regional-apartment-management-fee-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 14,
+              "position": 15,
               "name": "전기차 보조금 지역 순위",
               "url": "https://www.taxyou.co.kr/regional-ev-subsidy-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 15,
+              "position": 16,
               "name": "4년제 대학 등록금 순위",
               "url": "https://www.taxyou.co.kr/university-tuition-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 16,
+              "position": 17,
               "name": "알뜰폰 요금제 12개월 총비용 비교",
               "url": "https://www.taxyou.co.kr/mvno-cost-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 17,
+              "position": 18,
               "name": "전기차 충전요금 로밍 비교",
               "url": "https://www.taxyou.co.kr/ev-charging-cost-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 18,
+              "position": 19,
               "name": "장기렌트 견적 총비용 비교",
               "url": "https://www.taxyou.co.kr/long-term-car-rental-cost-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 19,
+              "position": 20,
               "name": "신용카드 실질 혜택률 비교",
               "url": "https://www.taxyou.co.kr/credit-card-reward-rank.html"
             },
             {
               "@type": "ListItem",
-              "position": 20,
+              "position": 21,
               "name": "원화 대비 주요 통화 환율 변동률 순위",
               "url": "https://www.taxyou.co.kr/krw-currency-change-rank.html"
             }
@@ -34666,6 +34985,10 @@
       },
       {
         "tag": "h3",
+        "text": "시도별 주택구입부담지수(K-HAI) 순위"
+      },
+      {
+        "tag": "h3",
         "text": "IRP 수수료 비교 순위"
       },
       {
@@ -34728,6 +35051,7 @@
       "mortgage-rate-rank.html",
       "lifestyle-business-ranking.html",
       "regional-apartment-transaction-price-rank.html",
+      "regional-housing-affordability-rank.html",
       "irp-fee-rank.html",
       "regional-unsold-housing-rank.html",
       "regional-apartment-management-fee-rank.html",
@@ -34743,6 +35067,7 @@
       "krw-currency-change-rank.html",
       "irp-fee-rank.html",
       "regional-unsold-housing-rank.html",
+      "regional-housing-affordability-rank.html",
       "regional-apartment-management-fee-rank.html",
       "regional-ev-subsidy-rank.html",
       "university-tuition-rank.html",
@@ -34787,7 +35112,7 @@
     "inlineScriptSha256": [
       "02db839d66c9a2a592979db35a3e50cdfe94c84acf7e992d18fc2187b2d48f34"
     ],
-    "visibleTextSha256": "d72589545f26566cc847ce345a3bf3fbac8f8415d6e29c6bf0efcafd491a46cd"
+    "visibleTextSha256": "a077ac8721081d0495d653100189c721aed937cb36d2ab2ef0351ba54f0df968"
   },
   "regional-apartment-management-fee-rank.html": {
     "title": "지역별 아파트 공용관리비 순위 | 84㎡ 월평균 비교 - TaxYou",
@@ -35282,6 +35607,7 @@
       "https://www.reb.or.kr/r-one/portal/stat/easyStatPage/A_2024_00189.do",
       "https://www.reb.or.kr/reb/cm/cntnts/cntntsView.do?cntntsId=1303&amp;mi=9993",
       "https://www.reb.or.kr/r-one/portal/compose/scheduleStatsPage.do",
+      "regional-housing-affordability-rank.html",
       "acquisition-tax.html",
       "mortgage-loan-calculator.html",
       "mortgage-rate-rank.html",
@@ -35358,7 +35684,7 @@
     "inlineScriptSha256": [
 
     ],
-    "visibleTextSha256": "e6a8ae33417acde28a89fa5f9e9c9e3d940eef3bd31f149eefad59e660771c3c"
+    "visibleTextSha256": "a9e998fc72ab788d974fa031d2e57844aec0eea98af51b8daff683ba4301eace"
   },
   "regional-ev-subsidy-rank.html": {
     "title": "2026 전기차 보조금 지역 순위 | 아이오닉 5·모델 Y 비교 - TaxYou",
@@ -35927,6 +36253,271 @@
 
     ],
     "visibleTextSha256": "8c0681cddb1fc4455cb1c0603789a73381a8054be6204e1c16e765818f149ccc"
+  },
+  "regional-housing-affordability-rank.html": {
+    "title": "시도별 주택구입부담지수(K-HAI) 순위 | 지역별 추이 - TaxYou",
+    "canonical": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",
+    "meta": [
+      {
+        "type": "name",
+        "key": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "type": "name",
+        "key": "description",
+        "content": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요."
+      },
+      {
+        "type": "name",
+        "key": "author",
+        "content": "앱틀리에 편집팀"
+      },
+      {
+        "type": "name",
+        "key": "robots",
+        "content": "index, follow"
+      },
+      {
+        "type": "name",
+        "key": "twitter:card",
+        "content": "summary"
+      },
+      {
+        "type": "name",
+        "key": "twitter:title",
+        "content": "시도별 주택구입부담지수(K-HAI) 순위 | 지역별 추이 - TaxYou"
+      },
+      {
+        "type": "name",
+        "key": "twitter:description",
+        "content": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요."
+      },
+      {
+        "type": "name",
+        "key": "twitter:image",
+        "content": "https://www.taxyou.co.kr/images/og/regional-housing-affordability-rank.png"
+      },
+      {
+        "type": "name",
+        "key": "twitter:image:alt",
+        "content": "세 높이의 아파트 건물과 상환부담 계기판을 그린 시도별 주택구입부담지수 순위 일러스트"
+      },
+      {
+        "type": "property",
+        "key": "og:type",
+        "content": "website"
+      },
+      {
+        "type": "property",
+        "key": "og:locale",
+        "content": "ko_KR"
+      },
+      {
+        "type": "property",
+        "key": "og:site_name",
+        "content": "TaxYou"
+      },
+      {
+        "type": "property",
+        "key": "og:title",
+        "content": "시도별 주택구입부담지수(K-HAI) 순위 | 지역별 추이 - TaxYou"
+      },
+      {
+        "type": "property",
+        "key": "og:description",
+        "content": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요."
+      },
+      {
+        "type": "property",
+        "key": "og:url",
+        "content": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html"
+      },
+      {
+        "type": "property",
+        "key": "og:image",
+        "content": "https://www.taxyou.co.kr/images/og/regional-housing-affordability-rank.png"
+      },
+      {
+        "type": "property",
+        "key": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "type": "property",
+        "key": "og:image:width",
+        "content": "512"
+      },
+      {
+        "type": "property",
+        "key": "og:image:height",
+        "content": "512"
+      },
+      {
+        "type": "property",
+        "key": "og:image:alt",
+        "content": "세 높이의 아파트 건물과 상환부담 계기판을 그린 시도별 주택구입부담지수 순위 일러스트"
+      }
+    ],
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "시도별 주택구입부담지수(K-HAI) 순위",
+        "url": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",
+        "description": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TaxYou",
+            "item": "https://www.taxyou.co.kr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "순위·비교",
+            "item": "https://www.taxyou.co.kr/ranking.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "시도별 주택구입부담지수(K-HAI) 순위",
+            "item": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html"
+          }
+        ]
+      }
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "시도별 주택구입부담지수(K-HAI) 순위"
+      },
+      {
+        "tag": "h2",
+        "text": "2026년 2분기 시도별 주택구입부담지수 순위"
+      },
+      {
+        "tag": "h2",
+        "text": "관심 지역의 순위와 분기별 추이 비교"
+      },
+      {
+        "tag": "h2",
+        "text": "주택구입부담지수 100은 어떤 뜻인가요?"
+      },
+      {
+        "tag": "h2",
+        "text": "공표 원표와 순위 산정 방법"
+      },
+      {
+        "tag": "h2",
+        "text": "자주 묻는 질문"
+      },
+      {
+        "tag": "h2",
+        "text": "주택 구입 전에 함께 볼 지표"
+      }
+    ],
+    "links": [
+      "#pageContent",
+      "author.html",
+      "./#calculatorMenu",
+      "ranking.html",
+      "filing-guides.html",
+      "about.html",
+      "guide.html",
+      "blog.html",
+      "./",
+      "ranking.html",
+      "#publishedBaseline",
+      "#khaiCompare",
+      "#khaiInterpretation",
+      "mortgage-loan-calculator.html",
+      "https://houstat.hf.go.kr/research/portal/stat/easyStatPage/T186503126543136.do",
+      "https://houstat.hf.go.kr/research/portal/theme/indexStatKHAIPage.do",
+      "regional-apartment-transaction-price-rank.html",
+      "mortgage-rate-rank.html",
+      "mortgage-loan-calculator.html",
+      "author.html",
+      "methodology.html",
+      "faq.html",
+      "editorial-policy.html",
+      "./#calculationStandards",
+      "privacy.html",
+      "./#contactInfo"
+    ],
+    "assets": [
+      {
+        "tag": "script",
+        "attributes": {
+          "async": true,
+          "src": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407866838876740",
+          "crossorigin": "anonymous"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "defer": true,
+          "src": "https://unpkg.com/lucide@1.75.0/dist/umd/lucide.min.js"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "stylesheet",
+          "href": "style.css?v=20260817-ui-consistency"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/common.js"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/published-rank-math.js?v=20261201"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/published-rank-pages.js?v=20261201"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/export-report.js?v=20261118-report-loading"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/calculator-page.js"
+        }
+      }
+    ],
+    "inlineScriptSha256": [
+      "698091082643cea553a8d23ed8b8d9cb9b6978c4a54f1befd18f490a9e63a6f8"
+    ],
+    "visibleTextSha256": "70fe4d8803d883a2010c9ddb371d468655ca3016f396fe7ffef120984a26961a"
   },
   "regional-unsold-housing-rank.html": {
     "title": "지역별 미분양 순위 | 2026년 9월 준공 후·전월 증감 - TaxYou",
@@ -45361,6 +45952,7 @@
       "https://www.law.go.kr/법령/부가가치세법/제29조",
       "https://www.law.go.kr/법령/부가가치세법/제30조",
       "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2278&cntntsId=7665",
+      "closure-residual-vat-calculator.html",
       "commercial-lease-premium-tax-calculator.html",
       "simplified-vs-general-vat-calculator.html",
       "freelancer-business-tax-calculator.html",
@@ -45435,7 +46027,7 @@
     "inlineScriptSha256": [
 
     ],
-    "visibleTextSha256": "d6abe27712a9664d41610c5eded51ef037456d24476f91276b7b7128fd8cd8d2"
+    "visibleTextSha256": "efbb1a50a55a935ab07c0b91c319397b4dfc2a60e4e102e38d3896491ef9d085"
   },
   "vat-return-filing-guide.html": {
     "title": "개인 일반과세자 부가세 확정신고 방법 | 홈택스 매출·매입 자료 대조 - TaxYou",

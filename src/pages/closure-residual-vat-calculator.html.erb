@@ -1,0 +1,110 @@
+<section class="calculator-section active" aria-labelledby="closureResidualTitle">
+    <h2 id="closureResidualTitle">폐업 예정일과 남을 품목 입력</h2>
+    <form id="closureResidualForm">
+        <div class="tax-form-card form-grid">
+            <div class="helper-box form-span-full">
+                <strong>일반과세자 · 두 날짜에 같은 품목이 남는 경우</strong>
+                <p>기본 예시는 12월 말과 1월 초를 비교합니다. 한 날짜만 계산하려면 2안 폐업일을 비워 두세요. 날짜별 재고 시가가 다르면 각각 입력하세요.</p>
+            </div>
+            <div class="form-group"><label for="closureFirstDate">1안 폐업일</label><input id="closureFirstDate" name="firstDate" type="date" min="2026-01-01" max="2027-12-31" value="2026-12-31" required></div>
+            <div class="form-group"><label for="closureSecondDate">2안 폐업일 (선택)</label><input id="closureSecondDate" name="secondDate" type="date" min="2026-01-01" max="2027-12-31" value="2027-01-01"></div>
+            <div id="closureItems" class="average-lot-list form-span-full"></div>
+            <div class="form-group form-span-full"><button id="closureAddItem" type="button" class="btn-add">+ 남은 품목 추가</button></div>
+        </div>
+        <p id="closureError" class="notice-text" role="alert" tabindex="-1" hidden></p>
+        <button type="submit" class="btn-calc">폐업일별 예상 부가세 계산하기</button>
+    </form>
+</section>
+<noscript><p class="helper-box">품목 추가와 계산에는 JavaScript가 필요합니다. 아래 계산 예시와 과세 기준은 그대로 읽을 수 있습니다.</p></noscript>
+<template id="closureItemTemplate">
+    <fieldset class="tax-form-card form-grid">
+        <legend>품목</legend>
+        <div class="form-group"><label data-label="name">품목 이름 (선택)</label><input data-field="name" type="text" maxlength="45" placeholder="예: 업소용 냉장고"></div>
+        <div class="form-group"><label data-label="type">자산 종류</label><select data-field="type"><option value="inventory">판매용 재고</option><option value="equipment">기계·집기 등 감가상각자산</option><option value="building">건물·구축물</option></select></div>
+        <div class="form-group form-span-full">
+            <label data-label="status">과세대상 여부</label>
+            <select data-field="status"><option value="unknown">모름 · 확인 필요</option><option value="included">과세대상 확인</option><option value="outside">이번 계산에서 제외</option></select>
+            <small>매입세액 공제 내역과 폐업일에 실제로 남는지 확인하세요. 과세 여부가 불확실하면 ‘모름’을 선택하세요.</small>
+        </div>
+        <div data-kind="inventory" class="form-group" hidden><label data-label="marketFirst">1안 폐업일 재고 시가 (원)</label><input data-field="marketFirst" type="text" inputmode="numeric" maxlength="17" disabled><small>부가세를 뺀 폐업일 시가를 입력하세요.</small></div>
+        <div data-kind="compareInventory" class="form-group" hidden><label data-label="marketSecond">2안 폐업일 재고 시가 (원)</label><input data-field="marketSecond" type="text" inputmode="numeric" maxlength="17" disabled></div>
+        <div data-kind="depreciable" class="form-grid nested-form-grid form-span-full" hidden>
+            <div class="form-group"><label data-label="acquiredOn">취득일</label><input data-field="acquiredOn" type="date" min="1900-01-01" max="2027-12-31" disabled></div>
+            <div class="form-group"><label data-label="purchase">취득 공급가액 (원)</label><input data-field="purchase" type="text" inputmode="numeric" maxlength="17" disabled><small>매입세액을 공제받은 자산의 부가세 제외 가액입니다.</small></div>
+        </div>
+        <div class="form-group form-span-full"><button type="button" class="btn-remove">품목 삭제</button></div>
+    </fieldset>
+</template>
+<template id="closureDetailTemplate">
+    <p>품목별 과세표준에 일반과세자 세율 10%를 적용합니다. 확인이 필요한 품목은 아래에 따로 표시합니다.</p>
+    <div class="loan-table-wrap" tabindex="0" aria-label="폐업 잔존재화 품목별 세액" data-full-report-table>
+        <table class="content-table">
+            <caption>비교안별 품목과 계산 근거</caption>
+            <thead><tr><th scope="col">품목</th><th scope="col">자산 종류</th><th scope="col">비교안</th><th scope="col">계산 근거</th><th scope="col">과세표준</th><th scope="col">예상 부가세</th></tr></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</template>
+
+<p class="article-lead">폐업일에 사업용 재고나 집기 등이 남아 있으면 부가가치세법상 일정 요건에서 사업자가 자신에게 공급한 것으로 봅니다. 이것을 폐업 시 잔존재화의 간주공급이라고 합니다. 계산기는 각 품목의 과세표준과 부가세를 보여주고, 반기가 바뀌는 폐업일을 비교할 수 있습니다.</p>
+<nav class="guide-jump-nav" aria-label="폐업 잔존재화 계산 안내"><a href="#closureVatRules">품목별 입력 기준</a><a href="#closureVatExample">폐업일 비교 예시</a><a href="#closureVatFAQ">자주 묻는 질문</a></nav>
+
+<section class="info-section" id="closureVatRules">
+    <h2>재고 시가와 감가상각자산 취득가액을 구분하세요</h2>
+    <div class="loan-table-wrap" tabindex="0" aria-label="폐업 잔존재화 과세표준 기준">
+        <table class="content-table">
+            <caption>일반과세자의 폐업 잔존재화 과세표준</caption>
+            <thead><tr><th scope="col">종류</th><th scope="col">입력 금액</th><th scope="col">과세표준 계산</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">판매용 재고</th><td>폐업일의 시가</td><td>각 날짜에 입력한 시가</td></tr>
+                <tr><th scope="row">기계·집기 등</th><td>취득 공급가액</td><td>취득가액 × (1 − 25% × 경과 과세기간 수), 최대 4기 적용</td></tr>
+                <tr><th scope="row">건물·구축물</th><td>취득 공급가액</td><td>취득가액 × (1 − 5% × 경과 과세기간 수), 최대 20기 적용</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p>일반과세자의 과세기간은 1~6월과 7~12월입니다. 취득일이 속한 과세기간의 시작부터 폐업일이 속한 과세기간의 시작까지 몇 기가 지났는지 셉니다. 같은 반기에 취득하고 폐업하면 0기입니다. 과세표준에 세율 10%를 곱해 예상 부가세를 구합니다.</p>
+</section>
+
+<section class="info-section" id="closureVatExample">
+    <h2>12월 31일과 1월 1일을 비교하는 계산 예시</h2>
+    <div class="example-box">
+        <p>2025년 7월 10일에 공급가액 400만 원으로 산 냉장고와, 두 날짜 모두 시가가 50만 원인 재고가 남는다고 가정합니다.</p>
+        <p>2026년 12월 31일에는 2기가 지나 냉장고 과세표준이 200만 원입니다. 재고와 합친 과세표준은 250만 원, 예상 부가세는 <strong>25만 원</strong>입니다. 2027년 1월 1일에는 3기가 지나 냉장고 과세표준이 100만 원입니다. 재고와 합친 과세표준은 150만 원, 예상 부가세는 <strong>15만 원</strong>입니다.</p>
+        <p>두 날짜에 남는 품목과 재고 시가를 같게 두면 잔존재화 부가세 차이는 10만 원입니다. 실제 폐업일은 사업을 실질적으로 그만둔 날을 기준으로 확인하세요.</p>
+    </div>
+</section>
+
+<section class="info-section">
+    <h2>신고 전에 품목별로 확인할 자료</h2>
+    <div class="info-grid">
+        <article class="info-card"><h3>폐업일 재고 목록</h3><p>수량과 정상 거래가격 등 시가 판단에 사용한 자료를 정리하세요. 폐업 전에 이미 판매한 품목은 그 거래를 별도로 확인하세요.</p></article>
+        <article class="info-card"><h3>취득 세금계산서와 신고 내역</h3><p>기계·집기·건물의 취득일과 공급가액, 해당 매입세액의 공제 여부를 대조하세요. 확인이 덜 된 품목은 소계에서 보류됩니다.</p></article>
+        <article class="info-card"><h3>폐업 확정신고</h3><p>일반적인 신고·납부 기한은 폐업일이 속한 달의 다음 달 25일입니다. 폐업일까지의 매출·매입과 잔존재화를 함께 확인하세요.</p></article>
+    </div>
+    <div class="policy-box"><p>2026년 12월 1일 검토 법령을 2026년과 2027년 비교에 동일하게 적용합니다. 일반과세자가 과세사업에 쓰던 단순 사례를 지원합니다. 간이과세, 유형 전환, 면세 겸영, 부분 공제, 사업 포괄양도, 의제매입세액 조정은 별도로 확인하세요. 최대 30개 품목을 원 단위로 입력할 수 있고 소수 원은 계산 근거 확인용으로 표시합니다.</p></div>
+</section>
+
+<span id="closureVatFAQ"></span>
+<section class="info-section">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq-list">
+        <details><summary>폐업할 때 중고 집기의 시가를 입력하나요?</summary><p>매입세액을 공제받은 감가상각자산이라면 취득 공급가액과 취득일을 입력하세요. 세법상 경과 과세기간을 반영합니다. 판매용 재고는 폐업일 시가를 입력합니다.</p></details>
+        <details><summary>올해 산 집기도 폐업하면 과세표준이 줄어드나요?</summary><p>취득일과 폐업일이 같은 반기면 경과 과세기간은 0기입니다. 6월 말과 7월 초 또는 12월 말과 1월 초처럼 반기 경계를 지나면 경과기간이 달라집니다.</p></details>
+        <details><summary>매입세액 공제 여부가 기억나지 않으면 어떻게 하나요?</summary><p>‘모름’을 선택하면 해당 품목이 확인 필요로 표시됩니다. 세금계산서와 당시 신고의 매입세액 공제 내역을 대조한 뒤 다시 계산하세요.</p></details>
+        <details><summary>면세 농산물에 의제매입세액공제를 받았다면요?</summary><p>폐업 시 남은 해당 원재료에는 의제매입세액을 납부세액에 가산하거나 환급세액에서 공제하는 별도 규정이 있습니다. 국세청 사전답변과 신고서를 확인하세요.</p></details>
+    </div>
+</section>
+
+<section class="info-section">
+    <h2>공식 근거와 관련 계산기</h2>
+    <ul class="source-list">
+        <li><a href="https://www.law.go.kr/법령/부가가치세법/제10조">부가가치세법 제10조 · 폐업 시 재화 공급의 특례</a></li>
+        <li><a href="https://www.law.go.kr/법령/부가가치세법/제5조">부가가치세법 제5조 · 일반과세자의 과세기간</a></li>
+        <li><a href="https://www.law.go.kr/법령/부가가치세법/제30조">부가가치세법 제30조 · 세율</a></li>
+        <li><a href="https://www.law.go.kr/법령/부가가치세법/제29조">부가가치세법 제29조 · 과세표준</a></li>
+        <li><a href="https://www.law.go.kr/법령/부가가치세법시행령/제66조">부가가치세법 시행령 제66조 · 감가상각자산 계산</a></li>
+        <li><a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2448&amp;nttSn=1393">국세청 · 폐업 확정신고 안내</a></li>
+        <li><a href="https://taxlaw.nts.go.kr/qt/USEQTA002P.do?ntstDcmId=200000000000001498">국세청 사전답변 · 의제매입세액 조정</a></li>
+    </ul>
+    <nav class="guide-jump-nav" aria-label="폐업 부가세 관련 도구"><a href="vat-calculator.html">거래 공급가액·부가세 계산</a><a href="commercial-lease-premium-tax-calculator.html">상가 권리금 세금 계산기</a><a href="deemed-input-tax-credit-calculator.html">의제매입세액공제 계산기</a></nav>
+</section>

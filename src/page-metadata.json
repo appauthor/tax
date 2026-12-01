@@ -201,7 +201,7 @@
         "attributes": {
           "type": "application/ld+json"
         },
-        "content": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"이용 안내\",\n  \"url\": \"https://www.taxyou.co.kr/about.html\",\n  \"description\": \"택스유 세금·금융 계산기와 순위·비교 도구의 선택 방법, 결과 저장·공유, 신고·신청 가이드에서 준비자료를 확인하는 방법을 안내합니다.\",\n  \"dateModified\": \"2026-11-19\",\n  \"inLanguage\": \"ko-KR\",\n  \"isPartOf\": {\n    \"@type\": \"WebSite\",\n    \"name\": \"TaxYou\",\n    \"url\": \"https://www.taxyou.co.kr/\",\n    \"alternateName\": [\n      \"택스유\",\n      \"통합 세금·금융 계산기\"\n    ]\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"앱틀리에(Apptelier)\"\n  }\n}"
+        "content": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"이용 안내\",\n  \"url\": \"https://www.taxyou.co.kr/about.html\",\n  \"description\": \"택스유 세금·금융 계산기와 순위·비교 도구의 선택 방법, 결과 저장·공유, 신고·신청 가이드에서 준비자료를 확인하는 방법을 안내합니다.\",\n  \"dateModified\": \"2026-12-01\",\n  \"inLanguage\": \"ko-KR\",\n  \"isPartOf\": {\n    \"@type\": \"WebSite\",\n    \"name\": \"TaxYou\",\n    \"url\": \"https://www.taxyou.co.kr/\",\n    \"alternateName\": [\n      \"택스유\",\n      \"통합 세금·금융 계산기\"\n    ]\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"앱틀리에(Apptelier)\"\n  }\n}"
       },
       {
         "tag": "link",
@@ -229,7 +229,7 @@
       "icon": null,
       "title": "이용 안내",
       "subtitle": "계산기 선택부터 결과 확인·저장, 신고와 신청 준비까지 순서대로 안내합니다.",
-      "notice": "내용 업데이트 2026년 11월 19일 · 계산·비교 결과는 선택한 조건과 공개 자료를 바탕으로 한 참고값입니다."
+      "notice": "내용 업데이트 2026년 12월 1일 · 계산·비교 결과는 선택한 조건과 공개 자료를 바탕으로 한 참고값입니다."
     },
     "contentMeta": "",
     "breadcrumb": [
@@ -8759,7 +8759,7 @@
       "subtitle": "세금, 주택자금과 대출 상환 조건을 목적별 계산기에서 간편하게 확인하세요.",
       "notice": "모든 결과는 입력 조건에 따른 참고용 예상값이며 실제 신고·대출 심사를 대신하지 않습니다."
     },
-    "contentMeta": "<div class=\"content-meta\"><span>운영: 앱틀리에(Apptelier)</span><span>최근 업데이트: 2026-11-26</span></div>",
+    "contentMeta": "<div class=\"content-meta\"><span>운영: 앱틀리에(Apptelier)</span><span>최근 업데이트: 2026-12-01</span></div>",
     "breadcrumb": [
 
     ],
@@ -14030,7 +14030,7 @@
         "attributes": {
           "type": "application/ld+json"
         },
-        "content": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"CollectionPage\",\n  \"name\": \"순위·비교\",\n  \"url\": \"https://www.taxyou.co.kr/ranking.html\",\n  \"description\": \"공개 통계를 참고한 TaxYou 경제 순위·비교 계산기 모음입니다.\",\n  \"dateModified\": \"2026-11-24\",\n  \"inLanguage\": \"ko-KR\",\n  \"isPartOf\": {\n    \"@type\": \"WebSite\",\n    \"name\": \"TaxYou\",\n    \"url\": \"https://www.taxyou.co.kr/\",\n    \"alternateName\": [\n      \"택스유\",\n      \"통합 세금·금융 계산기\"\n    ]\n  },\n  \"mainEntity\": {\n    \"@type\": \"ItemList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"연봉 순위 계산기\",\n        \"url\": \"https://www.taxyou.co.kr/salary-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"순자산 순위\",\n        \"url\": \"https://www.taxyou.co.kr/net-worth-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"기준 중위소득 계산기\",\n        \"url\": \"https://www.taxyou.co.kr/median-income-calculator.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 4,\n        \"name\": \"세금 납부 순위\",\n        \"url\": \"https://www.taxyou.co.kr/tax-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 5,\n        \"name\": \"예금·적금 금리 순위\",\n        \"url\": \"https://www.taxyou.co.kr/savings-rate-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 6,\n        \"name\": \"100대 생활업종 증가율·밀도 순위\",\n        \"url\": \"https://www.taxyou.co.kr/lifestyle-business-ranking.html\"\n      }\n    ]\n  }\n}"
+        "content": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"CollectionPage\",\n  \"name\": \"순위·비교\",\n  \"url\": \"https://www.taxyou.co.kr/ranking.html\",\n  \"description\": \"공개 통계를 참고한 TaxYou 경제 순위·비교 계산기 모음입니다.\",\n  \"dateModified\": \"2026-12-01\",\n  \"inLanguage\": \"ko-KR\",\n  \"isPartOf\": {\n    \"@type\": \"WebSite\",\n    \"name\": \"TaxYou\",\n    \"url\": \"https://www.taxyou.co.kr/\",\n    \"alternateName\": [\n      \"택스유\",\n      \"통합 세금·금융 계산기\"\n    ]\n  },\n  \"mainEntity\": {\n    \"@type\": \"ItemList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"연봉 순위 계산기\",\n        \"url\": \"https://www.taxyou.co.kr/salary-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"순자산 순위\",\n        \"url\": \"https://www.taxyou.co.kr/net-worth-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 3,\n        \"name\": \"기준 중위소득 계산기\",\n        \"url\": \"https://www.taxyou.co.kr/median-income-calculator.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 4,\n        \"name\": \"세금 납부 순위\",\n        \"url\": \"https://www.taxyou.co.kr/tax-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 5,\n        \"name\": \"예금·적금 금리 순위\",\n        \"url\": \"https://www.taxyou.co.kr/savings-rate-rank.html\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 6,\n        \"name\": \"100대 생활업종 증가율·밀도 순위\",\n        \"url\": \"https://www.taxyou.co.kr/lifestyle-business-ranking.html\"\n      }\n    ]\n  }\n}"
       },
       {
         "tag": "script",
@@ -14075,7 +14075,7 @@
       "subtitle": "공개 통계 순위, 내 견적의 생활비 비교와 주요 통화의 환율 흐름을 확인하세요.",
       "notice": "경제 순위는 공개 통계 기반 참고값이며, 예적금·주담대는 수집 시점 공시금리 기준입니다."
     },
-    "contentMeta": "<div class=\"content-meta\"><span>운영: 앱틀리에(Apptelier)</span><span>최근 업데이트: 2026-11-24</span></div>",
+    "contentMeta": "<div class=\"content-meta\"><span>운영: 앱틀리에(Apptelier)</span><span>최근 업데이트: 2026-12-01</span></div>",
     "breadcrumb": [
       {
         "href": "./",
@@ -44525,6 +44525,576 @@
     },
     "tail": [
 
+    ]
+  },
+  "closure-residual-vat-calculator.html": {
+    "htmlAttributes": {
+      "lang": "ko"
+    },
+    "bodyAttributes": {
+      "data-calculator": "business-car-depreciation-calculator",
+      "class": "static-finance-page"
+    },
+    "mainAttributes": {
+      "class": "container"
+    },
+    "head": [
+      {
+        "tag": "script",
+        "attributes": {
+          "async": true,
+          "src": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407866838876740",
+          "crossorigin": "anonymous"
+        },
+        "content": ""
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "charset": "UTF-8"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "google-adsense-account",
+          "content": "ca-pub-2407866838876740"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "shortcut icon",
+          "href": "https://www.taxyou.co.kr/favicon.ico"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image",
+          "content": "https://www.taxyou.co.kr/images/og/closure-residual-vat-calculator.png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:type",
+          "content": "image/png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:width",
+          "content": "512"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:height",
+          "content": "512"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:alt",
+          "content": "닫힌 가게, 남은 재고 상자와 두 장의 달력을 그린 폐업 잔존재화 부가세 계산기 일러스트"
+        }
+      },
+      {
+        "tag": "title",
+        "content": "폐업 잔존재화 부가세 계산기 | 폐업일별 세액 비교 - TaxYou"
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "description",
+          "content": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "author",
+          "content": "앱틀리에 편집팀"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "robots",
+          "content": "index, follow"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "theme-color",
+          "content": "#ffffff"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "canonical",
+          "href": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:type",
+          "content": "website"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:locale",
+          "content": "ko_KR"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:site_name",
+          "content": "TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:title",
+          "content": "폐업 잔존재화 부가세 계산기 | 폐업일별 세액 비교 - TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:description",
+          "content": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:url",
+          "content": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:card",
+          "content": "summary"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:title",
+          "content": "폐업 잔존재화 부가세 계산기 | 폐업일별 세액 비교 - TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:description",
+          "content": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다."
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "defer": true,
+          "src": "https://unpkg.com/lucide@1.75.0/dist/umd/lucide.min.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "stylesheet",
+          "href": "style.css?v=20260817-ui-consistency"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:image",
+          "content": "https://www.taxyou.co.kr/images/og/closure-residual-vat-calculator.png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:image:alt",
+          "content": "닫힌 가게, 남은 재고 상자와 두 장의 달력을 그린 폐업 잔존재화 부가세 계산기 일러스트"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "type": "application/ld+json"
+        },
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"폐업 잔존재화 부가세 계산기\",\"url\":\"https://www.taxyou.co.kr/closure-residual-vat-calculator.html\",\"description\":\"일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다.\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"All\",\"inLanguage\":\"ko-KR\",\"datePublished\":\"2026-12-01\",\"dateModified\":\"2026-12-01\",\"isAccessibleForFree\":true,\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"KRW\"},\"image\":\"https://www.taxyou.co.kr/images/og/business-car-depreciation-calculator.png\"}"
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "type": "application/ld+json"
+        },
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"TaxYou\",\"item\":\"https://www.taxyou.co.kr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"세금 계산기\",\"item\":\"https://www.taxyou.co.kr/#calculatorMenu\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"사업자 세금\",\"item\":\"https://www.taxyou.co.kr/#businessTaxCalculators\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"폐업 잔존재화 부가세 계산기\",\"item\":\"https://www.taxyou.co.kr/closure-residual-vat-calculator.html\"}]}"
+      }
+    ],
+    "header": {
+      "icon": "receipt-text",
+      "title": "폐업 잔존재화 부가세 계산기",
+      "subtitle": "재고·집기·건물의 과세표준을 구하고 두 폐업 예정일의 부가세를 비교하세요.",
+      "notice": "일반과세자 · 2026년 12월 1일 확인 법령 · 2027년은 같은 기준으로 비교"
+    },
+    "contentMeta": "<div class=\"content-meta\"><span>작성: <a href=\"author.html\">앱틀리에 편집팀</a></span><span>최근 검토: 2026-12-01</span></div>",
+    "breadcrumb": [
+      {
+        "href": "./",
+        "label": "TaxYou"
+      },
+      {
+        "href": "./#calculatorMenu",
+        "label": "세금 계산기"
+      },
+      {
+        "href": "./#businessTaxCalculators",
+        "label": "사업자 세금"
+      },
+      {
+        "label": "폐업 잔존재화 부가세 계산기"
+      }
+    ],
+    "footer": {
+      "note": "© 앱틀리에(Apptelier)"
+    },
+    "tail": [
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/common.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/closure-residual-vat-math.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/export-report.js?v=20261118-report-loading"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/calculator-page.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/closure-residual-vat-calculator.js"
+        },
+        "content": ""
+      }
+    ]
+  },
+  "regional-housing-affordability-rank.html": {
+    "htmlAttributes": {
+      "lang": "ko"
+    },
+    "bodyAttributes": {
+      "data-calculator": "regional-apartment-management-fee-rank",
+      "class": "static-finance-page"
+    },
+    "mainAttributes": {
+      "class": "container"
+    },
+    "head": [
+      {
+        "tag": "script",
+        "attributes": {
+          "async": true,
+          "src": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407866838876740",
+          "crossorigin": "anonymous"
+        },
+        "content": ""
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "charset": "UTF-8"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "shortcut icon",
+          "href": "https://www.taxyou.co.kr/favicon.ico"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "defer": true,
+          "src": "https://unpkg.com/lucide@1.75.0/dist/umd/lucide.min.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "stylesheet",
+          "href": "style.css?v=20260817-ui-consistency"
+        }
+      },
+      {
+        "tag": "title",
+        "content": "시도별 주택구입부담지수(K-HAI) 순위 | 지역별 추이 - TaxYou"
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "description",
+          "content": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "author",
+          "content": "앱틀리에 편집팀"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "robots",
+          "content": "index, follow"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:card",
+          "content": "summary"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:title",
+          "content": "시도별 주택구입부담지수(K-HAI) 순위 | 지역별 추이 - TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:description",
+          "content": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:image",
+          "content": "https://www.taxyou.co.kr/images/og/regional-housing-affordability-rank.png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:image:alt",
+          "content": "세 높이의 아파트 건물과 상환부담 계기판을 그린 시도별 주택구입부담지수 순위 일러스트"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:type",
+          "content": "website"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:locale",
+          "content": "ko_KR"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:site_name",
+          "content": "TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:title",
+          "content": "시도별 주택구입부담지수(K-HAI) 순위 | 지역별 추이 - TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:description",
+          "content": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:url",
+          "content": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image",
+          "content": "https://www.taxyou.co.kr/images/og/regional-housing-affordability-rank.png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:type",
+          "content": "image/png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:width",
+          "content": "512"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:height",
+          "content": "512"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:alt",
+          "content": "세 높이의 아파트 건물과 상환부담 계기판을 그린 시도별 주택구입부담지수 순위 일러스트"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "canonical",
+          "href": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "type": "application/ld+json"
+        },
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"시도별 주택구입부담지수(K-HAI) 순위\",\"url\":\"https://www.taxyou.co.kr/regional-housing-affordability-rank.html\",\"description\":\"한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요.\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"All\",\"inLanguage\":\"ko-KR\",\"datePublished\":\"2026-12-01\",\"dateModified\":\"2026-12-01\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"KRW\"}}"
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "type": "application/ld+json"
+        },
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"TaxYou\",\"item\":\"https://www.taxyou.co.kr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"순위·비교\",\"item\":\"https://www.taxyou.co.kr/ranking.html\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"시도별 주택구입부담지수(K-HAI) 순위\",\"item\":\"https://www.taxyou.co.kr/regional-housing-affordability-rank.html\"}]}"
+      }
+    ],
+    "header": {
+      "icon": "building-2",
+      "title": "시도별 주택구입부담지수(K-HAI) 순위",
+      "subtitle": "17개 시도의 상환 부담 순위와 전년 동기 변화, 관심 지역의 분기별 지수를 확인하세요.",
+      "notice": "한국주택금융공사 · 2026년 2분기 기준 · 17개 시도"
+    },
+    "contentMeta": "<div class=\"content-meta\"><span>작성: <a href=\"author.html\">앱틀리에 편집팀</a></span><span>최근 검토: 2026-12-01</span></div>",
+    "breadcrumb": [
+      {
+        "href": "./",
+        "label": "TaxYou"
+      },
+      {
+        "href": "ranking.html",
+        "label": "순위·비교"
+      },
+      {
+        "label": "시도별 주택구입부담지수(K-HAI) 순위"
+      }
+    ],
+    "footer": {
+      "note": "© 앱틀리에(Apptelier)"
+    },
+    "tail": [
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/common.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/published-rank-math.js?v=20261201"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/published-rank-pages.js?v=20261201"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/export-report.js?v=20261118-report-loading"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/calculator-page.js"
+        },
+        "content": ""
+      }
     ]
   }
 }

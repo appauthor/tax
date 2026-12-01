@@ -53,7 +53,31 @@
         };
     }
 
-    const api = { apartment, electricVehicle, tuition };
+    function housingAffordability(input, data) {
+        const quarterIndex = data.quarters.findIndex(([quarter]) => quarter === input.quarter);
+        if (quarterIndex < 4) throw new RangeError('전년 같은 분기와 비교할 수 있는 기준분기를 선택하세요.');
+        const selectedIndex = data.regions.indexOf(input.region);
+        const comparisonIndex = data.regions.indexOf(input.comparison);
+        if (selectedIndex <= 0 || comparisonIndex < 0 || selectedIndex === comparisonIndex) {
+            throw new RangeError('서로 다른 관심 지역과 비교 기준을 선택하세요.');
+        }
+
+        const [quarter, values] = data.quarters[quarterIndex];
+        const previous = data.quarters[quarterIndex - 4][1];
+        const rows = rank(data.regions.slice(1).map((name, index) => ({
+            name, value: values[index + 1], yearChange: values[index + 1] - previous[index + 1]
+        })));
+        const selected = rows.find(row => row.name === input.region);
+        return {
+            quarter, selected, rows,
+            comparison: values[comparisonIndex],
+            national: values[0],
+            history: data.quarters.slice(0, quarterIndex + 1).map(([period, readings]) =>
+                [period, readings[selectedIndex], readings[comparisonIndex]]).reverse()
+        };
+    }
+
+    const api = { apartment, electricVehicle, tuition, housingAffordability };
     if (typeof module === 'object' && module.exports) module.exports = api;
     else root.PublishedRankMath = api;
 })(typeof globalThis === 'object' ? globalThis : this);

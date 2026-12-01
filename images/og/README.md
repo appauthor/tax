@@ -20,6 +20,22 @@ After resizing, remove non-rendering file metadata (including EXIF, textual desc
 
 Source generations and prompt records are retained separately; generation records do not belong inside deployed image files. The 19 additional images below contain only `IHDR`, `sRGB`, `IDAT` and `IEND` chunks after preparation.
 
+## 2026-12-01 신규 OG 이미지
+
+두 파일 모두 전용 이미지로 생성한 뒤 512×512 PNG로 축소했다. 최종 한글과 여백을 확인했고 PNG CRC와 비표시 메타데이터 제거 전후 압축 픽셀 데이터의 일치를 검증했다.
+
+### closure-residual-vat-calculator
+
+```text
+Square 1:1 Open Graph thumbnail for TaxYou, final 512×512. Premium editorial tactile ceramic and folded-paper 3D still life. Deep ink navy, warm ivory and restrained amber, soft studio lighting. The upper third has a large, very clearly typeset Korean sans serif headline exactly two lines: '폐업 잔존재화' then '부가세 계산기'. In the lower two thirds, a closed small shop counter, two ivory inventory boxes, a tiny amber receipt and two offset calendar leaves with blank faces suggest comparing two closing dates. Deep navy background, wide safe margins, readable at thumbnail size. No other text, logos, watermark, years, tax rates or invented numbers.
+```
+
+### regional-housing-affordability-rank
+
+```text
+Square 1:1 Open Graph thumbnail for TaxYou, final 512×512. Premium editorial tactile ceramic and folded-paper 3D still life. Deep ink navy, warm ivory and restrained amber, soft studio lighting. The upper third has a large, very clearly typeset Korean sans serif headline exactly two lines: '주택구입부담지수' then '시도별 순위'. Lower two thirds show three ivory apartment buildings on graduated navy steps with an amber point and a small abstract repayment gauge; distinct silhouettes. Deep navy background, wide safe margins, readable at thumbnail size. No other text, logos, watermark, years, numbers or invented statistics.
+```
+
 ## Keyword mapping
 
 | Search keyword | Existing page | Image |

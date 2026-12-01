@@ -25,6 +25,7 @@
     "card-spending-deduction-calculator.html": "https://www.taxyou.co.kr/card-spending-deduction-calculator.html",
     "cash-gift-tax-filing-guide.html": "https://www.taxyou.co.kr/cash-gift-tax-filing-guide.html",
     "child-tax-credit-calculator.html": "https://www.taxyou.co.kr/child-tax-credit-calculator.html",
+    "closure-residual-vat-calculator.html": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html",
     "commercial-lease-deposit-calculator.html": "https://www.taxyou.co.kr/commercial-lease-deposit-calculator.html",
     "commercial-lease-premium-tax-calculator.html": "https://www.taxyou.co.kr/commercial-lease-premium-tax-calculator.html",
     "compound-interest-calculator.html": "https://www.taxyou.co.kr/compound-interest-calculator.html",
@@ -122,6 +123,7 @@
     "regional-apartment-transaction-price-rank.html": "https://www.taxyou.co.kr/regional-apartment-transaction-price-rank.html",
     "regional-ev-subsidy-rank.html": "https://www.taxyou.co.kr/regional-ev-subsidy-rank.html",
     "regional-health-insurance-premium-ranking.html": "https://www.taxyou.co.kr/regional-health-insurance-premium-ranking.html",
+    "regional-housing-affordability-rank.html": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",
     "regional-unsold-housing-rank.html": "https://www.taxyou.co.kr/regional-unsold-housing-rank.html",
     "rent-conversion-calculator.html": "https://www.taxyou.co.kr/rent-conversion-calculator.html",
     "rent-tax-credit-calculator.html": "https://www.taxyou.co.kr/rent-tax-credit-calculator.html",
@@ -167,13 +169,13 @@
   "sitemap": [
     {
       "url": "https://www.taxyou.co.kr/",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-12-01",
       "changefreq": "weekly",
       "priority": "1.0"
     },
     {
       "url": "https://www.taxyou.co.kr/ranking.html",
-      "lastmod": "2026-11-24",
+      "lastmod": "2026-12-01",
       "changefreq": "monthly",
       "priority": "0.8"
     },
@@ -461,7 +463,7 @@
     },
     {
       "url": "https://www.taxyou.co.kr/about.html",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-12-01",
       "changefreq": "monthly",
       "priority": "0.7"
     },
@@ -1132,6 +1134,18 @@
       "lastmod": "2026-11-26",
       "changefreq": "monthly",
       "priority": "0.8"
+    },
+    {
+      "url": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html",
+      "lastmod": "2026-12-01",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "url": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",
+      "lastmod": "2026-12-01",
+      "changefreq": "monthly",
+      "priority": "0.8"
     }
   ],
   "rss": {
@@ -1140,10 +1154,26 @@
       "link": "https://www.taxyou.co.kr/",
       "description": "세금·금융 계산기 신규 기능과 부동산, 대출, 금융·투자·연금, 증여·상속 관련 업데이트를 전합니다.",
       "language": "ko-KR",
-      "lastBuildDate": "Thu, 26 Nov 2026 00:00:00 +0900",
+      "lastBuildDate": "Tue, 01 Dec 2026 00:00:00 +0900",
       "self": "https://www.taxyou.co.kr/rss.xml"
     },
     "items": [
+      {
+        "title": "시도별 주택구입부담지수(K-HAI) 순위",
+        "link": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",
+        "guid": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",
+        "description": "한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요.",
+        "pubDate": "Tue, 01 Dec 2026 00:00:00 +0900",
+        "category": "순위·비교"
+      },
+      {
+        "title": "폐업 잔존재화 부가세 계산기",
+        "link": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html",
+        "guid": "https://www.taxyou.co.kr/closure-residual-vat-calculator.html",
+        "description": "일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다.",
+        "pubDate": "Tue, 01 Dec 2026 00:00:00 +0900",
+        "category": "사업자 세금"
+      },
       {
         "title": "업무용승용차 감가상각비 이월 계산기",
         "link": "https://www.taxyou.co.kr/business-car-depreciation-calculator.html",

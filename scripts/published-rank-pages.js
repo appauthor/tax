@@ -66,18 +66,55 @@
         };
     }
 
-    const renderers = { apartment, electric, university };
+    function housingAffordability(input, data) {
+        const result = PublishedRankMath.housingAffordability(input, data);
+        const { selected } = result;
+        const quarterText = period => period.replace(/^(\d{4})-Q([1-4])$/, '$1년 $2분기');
+        const points = value => (value / 10).toFixed(1);
+        const change = value => `${value > 0 ? '+' : ''}${points(value)}p`;
+        const main = [
+            ['기준분기', quarterText(result.quarter)],
+            ['관심 지역 순위', `${selected.name} · ${selected.rank}위 / ${result.rows.length}개 시도`, 'highlight-row'],
+            ['관심 지역 주택구입부담지수', points(selected.value), 'total-row'],
+            ['전년 같은 분기 대비', change(selected.yearChange)],
+            ['전국 공표 지수', points(result.national)]
+        ];
+        if (input.comparison !== '전국') main.push([`${input.comparison} 지수`, points(result.comparison)]);
+        main.push([`관심 지역 − ${input.comparison}`, change(selected.value - result.comparison)]);
+        return {
+            main,
+            tables: [
+                {
+                    caption: '관심 지역과 비교 기준의 분기별 지수',
+                    headers: ['분기', input.region, input.comparison, '관심 지역 − 비교 기준 (p)'],
+                    rows: result.history.map(([period, value, reference]) =>
+                        [quarterText(period), points(value), points(reference), change(value - reference)])
+                },
+                {
+                    caption: `${quarterText(result.quarter)} 시도별 순위`,
+                    headers: ['순위', '시도', '주택구입부담지수', '전년 동기 대비 (p)'],
+                    rows: result.rows.map(row =>
+                        [rankText(row.rank), row.name, points(row.value), change(row.yearChange)])
+                }
+            ],
+            formula: '한국주택금융공사 원자료를 기준으로 지수가 높은 순서입니다. 전년 같은 분기 대비 변화와 비교 기준과의 격차는 지수의 차이입니다.',
+            notice: `한국주택금융공사 HOUSTAT · 원표 확인 ${data.reviewedAt}. 전국은 비교 기준으로만 사용합니다. 이 지수는 표준대출 가정의 지역 통계입니다.`,
+            keepBaseline: true
+        };
+    }
 
-    function appendTable(container, rows, headers) {
+    const renderers = { apartment, electric, university, housingAffordability };
+
+    function appendTable(container, rows, headers, caption) {
         if (!rows.length) return;
         const wrap = document.createElement('div');
         wrap.className = 'loan-table-wrap';
         wrap.dataset.fullReportTable = '';
         wrap.tabIndex = 0;
-        wrap.setAttribute('aria-label', '상세 순위 표');
+        wrap.setAttribute('aria-label', caption ?? '상세 순위 표');
         const table = document.createElement('table');
         table.className = 'content-table';
-        table.createCaption().textContent = '선택 조건의 상세 순위';
+        table.createCaption().textContent = caption ?? '선택 조건의 상세 순위';
         const heading = table.createTHead().insertRow();
         for (const label of headers) {
             const header = document.createElement('th');
@@ -134,9 +171,11 @@
                 formula.textContent = report.formula;
                 const explanation = document.getElementById('formulaContent');
                 explanation.replaceChildren(formula);
-                appendTable(explanation, report.rows, report.headers);
+                for (const { rows, headers, caption } of report.tables ?? [report]) {
+                    appendTable(explanation, rows, headers, caption);
+                }
                 document.getElementById('resultNotice').textContent = report.notice;
-                baseline.hidden = true;
+                baseline.hidden = !report.keepBaseline;
                 showResult();
             } catch (cause) {
                 error.textContent = cause.message;

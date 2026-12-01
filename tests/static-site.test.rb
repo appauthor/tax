@@ -371,13 +371,16 @@ blog_source = File.read(File.join(ROOT, 'blog.html'))
 %w[practicalChecklists decisionCalculators].each do |section_id|
   errors << "blog.html: missing section #{section_id}" unless blog_source.include?(%(id="#{section_id}"))
 end
-content_hubs = %w[about.html guide.html blog.html]
-content_hub_updated_on = '2026-11-19'
-content_hubs.each do |hub_file|
+content_hub_updates = {
+  'about.html' => ['2026-12-01', '2026년 12월 1일'],
+  'guide.html' => ['2026-11-19', '2026년 11월 19일'],
+  'blog.html' => ['2026-11-19', '2026년 11월 19일']
+}
+content_hub_updates.each do |hub_file, (content_hub_updated_on, visible_date)|
   hub_source = File.read(File.join(ROOT, hub_file))
   schemas = hub_source.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten.map { |text| JSON.parse(text) }
   errors << "#{hub_file}: stale structured-data modification date" unless schemas.any? { |schema| schema['dateModified'] == content_hub_updated_on }
-  errors << "#{hub_file}: stale visible modification date" unless hub_source.include?('내용 업데이트 2026년 11월 19일')
+  errors << "#{hub_file}: stale visible modification date" unless hub_source.include?("내용 업데이트 #{visible_date}")
 end
 
 NEW_2026_09_13_PAGES.each do |file, contract|
@@ -991,7 +994,7 @@ rescue URI::InvalidURIError
 end
 errors << "sitemap coverage mismatch: missing=#{html_names - sitemap_files}, extra=#{sitemap_files - html_names}" unless sitemap_files == html_names
 {
-  'ranking.html' => '2026-11-24',
+  'ranking.html' => '2026-12-01',
   'year-end-tax-calculator.html' => '2026-11-18',
   'national-pension-calculator.html' => '2026-09-13',
   'savings-rate-rank.html' => '2026-10-29',
@@ -1005,7 +1008,7 @@ errors << "sitemap coverage mismatch: missing=#{html_names - sitemap_files}, ext
   lastmod = sitemap_entry && REXML::XPath.first(sitemap_entry, "*[local-name()='lastmod']")&.text
   errors << "sitemap lastmod mismatch for #{file}" unless lastmod == expected_lastmod
 end
-content_hubs.each do |hub_file|
+content_hub_updates.each do |hub_file, (content_hub_updated_on, _visible_date)|
   expected_url = "#{SITE_ORIGIN}/#{hub_file}"
   sitemap_entry = REXML::XPath.first(sitemap, "//*[local-name()='url'][*[local-name()='loc']='#{expected_url}']")
   lastmod = sitemap_entry && REXML::XPath.first(sitemap_entry, "*[local-name()='lastmod']")&.text

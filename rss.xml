@@ -5,8 +5,24 @@
     <link>https://www.taxyou.co.kr/</link>
     <description>세금·금융 계산기 신규 기능과 부동산, 대출, 금융·투자·연금, 증여·상속 관련 업데이트를 전합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.taxyou.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>시도별 주택구입부담지수(K-HAI) 순위</title>
+      <link>https://www.taxyou.co.kr/regional-housing-affordability-rank.html</link>
+      <guid isPermaLink="true">https://www.taxyou.co.kr/regional-housing-affordability-rank.html</guid>
+      <description>한국주택금융공사 2026년 2분기 주택구입부담지수로 17개 시도의 순위와 전년 동기 변화를 확인하고 관심 지역의 분기별 추이를 비교하세요.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+      <category>순위·비교</category>
+    </item>
+    <item>
+      <title>폐업 잔존재화 부가세 계산기</title>
+      <link>https://www.taxyou.co.kr/closure-residual-vat-calculator.html</link>
+      <guid isPermaLink="true">https://www.taxyou.co.kr/closure-residual-vat-calculator.html</guid>
+      <description>일반과세자의 폐업 잔존재화 부가세를 재고·집기·건물별로 계산하세요. 두 폐업일의 과세표준과 예상 세액 차이를 비교할 수 있습니다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+      <category>사업자 세금</category>
+    </item>
     <item>
       <title>업무용승용차 감가상각비 이월 계산기</title>
       <link>https://www.taxyou.co.kr/business-car-depreciation-calculator.html</link>

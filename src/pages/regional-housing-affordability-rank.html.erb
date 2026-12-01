@@ -1,0 +1,82 @@
+<% stats = JSON.parse(File.read(File.expand_path('../data/housing-affordability-index.json', __dir__))) -%>
+<% regions = stats.fetch('regions') -%>
+<% quarters = stats.fetch('quarters') -%>
+<% latest, values = quarters.last -%>
+<% prior, prior_values = quarters.fetch(-5) -%>
+<% quarter_text = ->(key) { key.sub(/(\d{4})-Q([1-4])/, '\1년 \2분기') } -%>
+<% points = ->(value) { format('%.1f', value / 10.0) } -%>
+<% rows = (1...regions.length).sort_by { |index| [-values.fetch(index), regions.fetch(index)] } -%>
+<p class="article-lead">한국주택금융공사 <%= quarter_text.call(latest) %> 주택구입부담지수(K-HAI)로 17개 시도를 비교합니다. 전국 공표 지수는 <strong><%= points.call(values.first) %></strong>입니다. 지수가 높을수록 해당 지역 중위소득 가구가 중위가격 주택을 표준대출로 살 때 원리금 상환 부담이 큽니다.</p>
+<nav class="guide-jump-nav" aria-label="주택구입부담지수 페이지 안내"><a href="#publishedBaseline">최신 시도 순위</a><a href="#khaiCompare">두 지역 추이 비교</a><a href="#khaiInterpretation">지수 읽는 법</a></nav>
+
+<section class="info-section" id="publishedBaseline">
+    <h2><%= quarter_text.call(latest) %> 시도별 주택구입부담지수 순위</h2>
+    <p><%= regions.fetch(rows.first) %>의 지수가 <strong><%= points.call(values.fetch(rows.first)) %></strong>로 가장 높고, <%= regions.fetch(rows.last) %>은 <strong><%= points.call(values.fetch(rows.last)) %></strong>로 가장 낮습니다. 전년 동기 대비 변화는 <%= quarter_text.call(prior) %> 지수를 뺀 값입니다.</p>
+    <div class="loan-table-wrap" tabindex="0" aria-label="최신 시도별 주택구입부담지수 순위">
+        <table class="content-table">
+            <caption>지수가 높은 순 · 같은 지수는 공동순위</caption>
+            <thead><tr><th scope="col">순위</th><th scope="col">시도</th><th scope="col"><%= quarter_text.call(latest) %></th><th scope="col"><%= quarter_text.call(prior) %></th><th scope="col">전년 동기 대비 (p)</th></tr></thead>
+            <tbody>
+                <% rows.each do |index| -%>
+                <% current = values.fetch(index); delta = current - prior_values.fetch(index) -%>
+                <tr><td><%= rows.index { |candidate| values.fetch(candidate) == current } + 1 %>위</td><th scope="row"><%= CGI.escapeHTML(regions.fetch(index)) %></th><td><%= points.call(current) %></td><td><%= points.call(prior_values.fetch(index)) %></td><td><%= delta.positive? ? '+' : '' %><%= points.call(delta) %></td></tr>
+                <% end -%>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="calculator-section active" id="khaiCompare" aria-labelledby="khaiCompareTitle">
+    <h2 id="khaiCompareTitle">관심 지역의 순위와 분기별 추이 비교</h2>
+    <form data-published-rank="housingAffordability" data-report-title="시도별 주택구입부담지수 비교 결과">
+        <div class="tax-form-card form-grid">
+            <div class="form-group">
+                <label for="khaiRegion">관심 지역</label>
+                <select id="khaiRegion" name="region"><% regions.drop(1).each do |name| %><option value="<%= CGI.escapeHTML(name) %>"><%= CGI.escapeHTML(name) %></option><% end %></select>
+            </div>
+            <div class="form-group">
+                <label for="khaiComparison">비교 기준</label>
+                <select id="khaiComparison" name="comparison"><% regions.each do |name| %><option value="<%= CGI.escapeHTML(name) %>"><%= CGI.escapeHTML(name) %></option><% end %></select>
+            </div>
+            <div class="form-group form-span-full">
+                <label for="khaiQuarter">기준분기</label>
+                <select id="khaiQuarter" name="quarter"><% quarters.drop(4).reverse_each do |period, _| %><option value="<%= period %>"><%= quarter_text.call(period) %></option><% end %></select>
+                <small>순위와 전년 동기 대비 변화는 이 분기를 기준으로 표시합니다. 추이는 <%= quarter_text.call(quarters.first.first) %>부터 선택한 분기까지 확인할 수 있습니다.</small>
+            </div>
+        </div>
+        <p class="notice-text" role="alert" tabindex="-1" hidden></p>
+        <button type="submit" class="btn-calc">순위와 분기별 차이 확인하기</button>
+    </form>
+</section>
+
+<section class="info-section" id="khaiInterpretation">
+    <h2>주택구입부담지수 100은 어떤 뜻인가요?</h2>
+    <div class="policy-box">
+        <p>K-HAI 100은 표준대출 원리금이 공사가 가정한 적정 상환부담과 같은 수준이라는 뜻입니다. 예를 들어 120이면 적정 상환부담의 1.2배입니다. 이 기준은 가구 소득의 100%를 뜻하지 않습니다.</p>
+        <p>지수에는 아파트 중위가격, 중위가구소득, 주택담보대출금리가 반영됩니다. 집값이 비슷한 지역도 소득 수준에 따라 순위가 달라질 수 있고, 같은 지역도 금리가 변하면 상환 부담이 달라질 수 있습니다.</p>
+        <p>공표 지수는 시도 단위로 비교하세요. 개인의 소득과 대출 조건에 따른 월 상환액은 <a href="mortgage-loan-calculator.html">주택담보대출 계산기</a>에서 확인할 수 있습니다.</p>
+    </div>
+</section>
+
+<section class="info-section">
+    <h2>공표 원표와 순위 산정 방법</h2>
+    <p>한국주택금융공사 HOUSTAT의 ‘지역별 주택구입부담지수’ 원자료를 분기별로 사용합니다. 전국은 비교 기준으로 표시하고 시도 순위에서 제외합니다. 소수 첫째 자리 공표값이 같으면 공동순위를 부여하고 동률인 지역 수에 따라 다음 순위를 부여합니다. 원표 확인일은 <%= stats.fetch('reviewedAt') %>입니다.</p>
+    <ul class="source-list">
+        <li><a href="<%= CGI.escapeHTML(stats.fetch('source')) %>">한국주택금융공사 · 지역별 주택구입부담지수 원표</a></li>
+        <li><a href="https://houstat.hf.go.kr/research/portal/theme/indexStatKHAIPage.do">한국주택금융공사 · K-HAI 정의와 산출 기준</a></li>
+    </ul>
+</section>
+
+<section class="info-section">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq-list">
+        <details><summary>지수가 5p 오르면 원리금이 5% 늘었다는 뜻인가요?</summary><p>5p는 두 분기 지수를 뺀 값입니다. 개별 가구의 원리금 변화율은 대출 금액과 조건을 적용해 별도로 계산해야 합니다.</p></details>
+        <details><summary>집값이 가장 비싼 지역의 부담지수도 항상 가장 높나요?</summary><p>부담지수에는 아파트 가격과 함께 지역별 소득, 표준대출 조건이 들어갑니다. 집값 순위와 부담지수 순위는 각각의 기준에 따라 달라질 수 있습니다.</p></details>
+        <details><summary>전국 지수는 17개 시도의 단순 평균인가요?</summary><p>이 페이지는 한국주택금융공사가 전국 단위로 공표한 지수를 그대로 보여줍니다. 17개 지역의 값을 합산해 나눈 값은 사용하지 않습니다.</p></details>
+    </div>
+</section>
+<section class="info-section">
+    <h2>주택 구입 전에 함께 볼 지표</h2>
+    <nav class="guide-jump-nav" aria-label="관련 주택 구입 비교 도구"><a href="regional-apartment-transaction-price-rank.html">지역별 아파트 실거래가 순위</a><a href="mortgage-rate-rank.html">주택담보대출 공시금리 순위</a><a href="mortgage-loan-calculator.html">주택담보대출 월 상환액 계산</a></nav>
+</section>
+<script id="publishedRankData" type="application/json"><%= json(stats).gsub('<', '\\u003c') %></script>

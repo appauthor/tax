@@ -336,6 +336,15 @@ h1 {
     display: none;
 }
 
+#closureItems fieldset {
+    min-width: 0;
+    margin: 0;
+}
+
+#closureItems [data-kind][hidden] {
+    display: none;
+}
+
 /* Currency comparison: shared form controls, with clearly grouped conditions. */
 .fx-rate-actions {
     display: flex;
