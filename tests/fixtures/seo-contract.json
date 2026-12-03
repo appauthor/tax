@@ -46038,7 +46038,7 @@
     "visibleTextSha256": "2f1deac67c9419ec08e68f93e6d983e033acc05a955dd1b3a551495ee1e64e6d"
   },
   "vat-calculator.html": {
-    "title": "부가세 계산기 | 공급가액·부가세·합계금액 계산",
+    "title": "부가세 계산기 | 부가세 포함·별도 금액과 공급가액 역산 - TaxYou",
     "canonical": "https://www.taxyou.co.kr/vat-calculator.html",
     "meta": [
       {
@@ -46084,7 +46084,7 @@
       {
         "type": "name",
         "key": "description",
-        "content": "부가세 계산기로 공급가액, 부가세, 합계금액을 상호 계산하세요. 공급가액 계산기 역산식과 원 미만 표시 처리, 계산 범위를 함께 안내합니다."
+        "content": "부가세 포함 금액에서 공급가액을 역산하거나, 부가세 별도 견적에 10%를 더해 결제 총액을 계산하세요. 같은 11만 원 거래를 두 조건으로 비교할 수 있습니다."
       },
       {
         "type": "name",
@@ -46119,12 +46119,12 @@
       {
         "type": "property",
         "key": "og:title",
-        "content": "부가세 계산기"
+        "content": "부가세 계산기 | 부가세 포함·별도 금액과 공급가액 역산 - TaxYou"
       },
       {
         "type": "property",
         "key": "og:description",
-        "content": "공급가액·부가세·합계금액을 기준별로 계산하고 역산 과정을 확인하세요."
+        "content": "부가세 포함 금액에서 공급가액을 역산하거나, 부가세 별도 견적에 10%를 더해 결제 총액을 계산하세요. 같은 11만 원 거래를 두 조건으로 비교할 수 있습니다."
       },
       {
         "type": "property",
@@ -46139,12 +46139,12 @@
       {
         "type": "name",
         "key": "twitter:title",
-        "content": "부가세 계산기"
+        "content": "부가세 계산기 | 부가세 포함·별도 금액과 공급가액 역산 - TaxYou"
       },
       {
         "type": "name",
         "key": "twitter:description",
-        "content": "공급가액, 부가세, 합계금액 간 변환과 원 미만 표시 방식을 확인하세요."
+        "content": "부가세 포함 금액에서 공급가액을 역산하거나, 부가세 별도 견적에 10%를 더해 결제 총액을 계산하세요. 같은 11만 원 거래를 두 조건으로 비교할 수 있습니다."
       }
     ],
     "structuredData": [
@@ -46162,7 +46162,7 @@
           "price": "0",
           "priceCurrency": "KRW"
         },
-        "dateModified": "2026-08-18"
+        "dateModified": "2026-12-03"
       },
       {
         "@context": "https://schema.org",
@@ -46220,7 +46220,7 @@
       },
       {
         "tag": "h2",
-        "text": "부가세 계산 예시"
+        "text": "같은 11만 원, 부가세 포함과 별도는 얼마씩 다를까요?"
       },
       {
         "tag": "h2",
@@ -46327,7 +46327,7 @@
     "inlineScriptSha256": [
 
     ],
-    "visibleTextSha256": "efbb1a50a55a935ab07c0b91c319397b4dfc2a60e4e102e38d3896491ef9d085"
+    "visibleTextSha256": "6cd4fbfffd749c66d8846395432a80b34881899703216e81832abf0910742daf"
   },
   "vat-return-filing-guide.html": {
     "title": "개인 일반과세자 부가세 확정신고 방법 | 홈택스 매출·매입 자료 대조 - TaxYou",

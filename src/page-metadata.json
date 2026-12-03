@@ -19368,13 +19368,13 @@
       },
       {
         "tag": "title",
-        "content": "부가세 계산기 | 공급가액·부가세·합계금액 계산"
+        "content": "부가세 계산기 | 부가세 포함·별도 금액과 공급가액 역산 - TaxYou"
       },
       {
         "tag": "meta",
         "attributes": {
           "name": "description",
-          "content": "부가세 계산기로 공급가액, 부가세, 합계금액을 상호 계산하세요. 공급가액 계산기 역산식과 원 미만 표시 처리, 계산 범위를 함께 안내합니다."
+          "content": "부가세 포함 금액에서 공급가액을 역산하거나, 부가세 별도 견적에 10%를 더해 결제 총액을 계산하세요. 같은 11만 원 거래를 두 조건으로 비교할 수 있습니다."
         }
       },
       {
@@ -19430,14 +19430,14 @@
         "tag": "meta",
         "attributes": {
           "property": "og:title",
-          "content": "부가세 계산기"
+          "content": "부가세 계산기 | 부가세 포함·별도 금액과 공급가액 역산 - TaxYou"
         }
       },
       {
         "tag": "meta",
         "attributes": {
           "property": "og:description",
-          "content": "공급가액·부가세·합계금액을 기준별로 계산하고 역산 과정을 확인하세요."
+          "content": "부가세 포함 금액에서 공급가액을 역산하거나, 부가세 별도 견적에 10%를 더해 결제 총액을 계산하세요. 같은 11만 원 거래를 두 조건으로 비교할 수 있습니다."
         }
       },
       {
@@ -19458,14 +19458,14 @@
         "tag": "meta",
         "attributes": {
           "name": "twitter:title",
-          "content": "부가세 계산기"
+          "content": "부가세 계산기 | 부가세 포함·별도 금액과 공급가액 역산 - TaxYou"
         }
       },
       {
         "tag": "meta",
         "attributes": {
           "name": "twitter:description",
-          "content": "공급가액, 부가세, 합계금액 간 변환과 원 미만 표시 방식을 확인하세요."
+          "content": "부가세 포함 금액에서 공급가액을 역산하거나, 부가세 별도 견적에 10%를 더해 결제 총액을 계산하세요. 같은 11만 원 거래를 두 조건으로 비교할 수 있습니다."
         }
       },
       {
@@ -19473,7 +19473,7 @@
         "attributes": {
           "type": "application/ld+json"
         },
-        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"부가세 계산기\",\"url\":\"https://www.taxyou.co.kr/vat-calculator.html\",\"description\":\"공급가액, 부가세 또는 합계금액을 입력해 나머지 금액을 계산하는 웹 계산기입니다.\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"All\",\"inLanguage\":\"ko-KR\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"KRW\"},\"dateModified\":\"2026-08-18\"}"
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"부가세 계산기\",\"url\":\"https://www.taxyou.co.kr/vat-calculator.html\",\"description\":\"공급가액, 부가세 또는 합계금액을 입력해 나머지 금액을 계산하는 웹 계산기입니다.\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"All\",\"inLanguage\":\"ko-KR\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"KRW\"},\"dateModified\":\"2026-12-03\"}"
       },
       {
         "tag": "script",
@@ -19504,7 +19504,7 @@
       "subtitle": "공급가액, 부가세 또는 합계금액 중 하나를 입력해 나머지 금액과 역산 과정을 확인하세요.",
       "notice": "일반과세자의 10% 거래금액 구분 도구이며 부가가치세 신고세액 계산기가 아닙니다."
     },
-    "contentMeta": "<div class=\"content-meta\"><span>작성: 앱틀리에 편집팀</span><span>최근 검토: 2026-08-18</span><span>적용: 2026년 8월 18일 확인 기준</span></div>",
+    "contentMeta": "<div class=\"content-meta\"><span>작성: 앱틀리에 편집팀</span><span>최근 검토: 2026-12-03</span><span>적용: 일반과세 10% 거래</span></div>",
     "breadcrumb": [
       {
         "href": "./",

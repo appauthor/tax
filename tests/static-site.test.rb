@@ -146,7 +146,7 @@ NEW_BUSINESS_VEHICLE_CALCULATORS = {
 }.freeze
 
 BUSINESS_CALCULATOR_REVIEW_DATES = {
-  'vat-calculator.html' => '2026-08-18',
+  'vat-calculator.html' => '2026-12-03',
   'freelancer-business-tax-calculator.html' => '2026-08-18',
   'simplified-vs-general-vat-calculator.html' => '2026-08-18',
   'sole-proprietor-vs-corporation-tax-calculator.html' => '2026-08-18',
