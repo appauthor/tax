@@ -5,8 +5,16 @@
     <link>https://www.taxyou.co.kr/</link>
     <description>세금·금융 계산기 신규 기능과 부동산, 대출, 금융·투자·연금, 증여·상속 관련 업데이트를 전합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.taxyou.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>전자세금계산서 발급세액공제 계산기</title>
+      <link>https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html</link>
+      <guid isPermaLink="true">https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html</guid>
+      <description>개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+      <category>사업자 세금</category>
+    </item>
     <item>
       <title>시도별 주택구입부담지수(K-HAI) 순위</title>
       <link>https://www.taxyou.co.kr/regional-housing-affordability-rank.html</link>

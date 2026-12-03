@@ -100,7 +100,64 @@
         }
     }
 
+    function bindInvoiceCredit(form) {
+        const stage = document.getElementById('businessStage');
+        const supply = document.getElementById('priorSupply');
+        const error = document.getElementById('invoiceError');
+        function syncForm() {
+            supply.disabled = stage.value === 'new';
+            supply.closest('.form-group').classList.toggle('is-hidden', supply.disabled);
+            error.hidden = true;
+            error.textContent = '';
+        }
+        syncForm();
+        form.addEventListener('input', syncForm);
+        form.addEventListener('change', syncForm);
+        form.addEventListener('submit', event => {
+            event.preventDefault();
+            const count = document.getElementById('invoiceCount').valueAsNumber;
+            const taxInput = document.getElementById('invoicePayable');
+            const payable = taxInput.value === '' ? null : taxInput.valueAsNumber;
+            const claimed = getMoneyValue('invoiceClaimed');
+            try {
+                const r = BusinessComplianceMath.calculateInvoiceCredit({
+                    businessStage: stage.value, priorSupply: getMoneyValue('priorSupply'),
+                    invoiceCount: count, alreadyClaimed: claimed, payable
+                });
+                const rows = [
+                    ['공급가액 요건', stage.value === 'new' ? '2026년 신규 개업' : formatWon(getMoneyValue('priorSupply')) + (r.eligible ? ' · 충족' : ' · 3억 원 이상')],
+                    ['기한 내 전송 건수', count.toLocaleString('ko-KR') + '건'],
+                    ['발급 건수에 따른 공제가능 세액', formatWon(r.gross)],
+                    ['올해 기공제세액', formatWon(claimed)],
+                    ['이번 신고 전 남은 연간 한도', formatWon(r.available)],
+                    ['연간 한도 적용 후 공제 상한', formatWon(r.beforeTaxLimit)],
+                    ['공제 직전 납부할 세액 한도', payable === null ? '미입력' : formatWon(Math.max(0, payable))]
+                ];
+                updateReportHeaders('INVOICE VAT CREDIT', '2026년 전자세금계산서 발급세액공제');
+                document.getElementById('captureArea').dataset.pdfCompression = 'FAST';
+                document.getElementById('resultTableBody').innerHTML = rows.map(([label, value]) =>
+                    `<tr><td>${label}</td><td class="text-right">${value}</td></tr>`).join('') +
+                    `<tr class="total-row"><td>이번 신고 예상 공제액</td><td class="text-right">${r.applied === null ? '납부할 세액 확인 필요' : formatWon(r.applied)}</td></tr>`;
+                let notice = '부가세 신고 시 전자세금계산서 발급세액공제신고서의 기공제세액과 건수를 대조하세요.';
+                if (!r.eligible) notice = '계속사업자의 직전 연도 사업장별 공급가액이 3억 원 이상이므로 이번 공제액은 0원입니다.';
+                else if (r.applied === null) notice = '공제 직전 세액을 입력하면 위 상한 안에서 이번 신고의 예상 공제액을 확인할 수 있습니다.';
+                else if (r.applied < r.beforeTaxLimit) notice = '공제 직전 납부할 세액이 더 적어 그 금액까지만 적용했습니다. 초과분으로 환급액이 늘어나지 않습니다.';
+                else if (r.beforeTaxLimit < r.gross) notice = '올해 이미 받은 공제액을 제외한 연간 잔여 한도까지만 적용했습니다.';
+                document.getElementById('resultNotice').textContent = notice;
+                document.getElementById('formulaContent').textContent = '대상자의 공제 상한은 발급 건수 × 200원과 연간 100만 원에서 기공제세액을 뺀 금액 중 작은 값입니다. 이번 신고 공제액은 공제 직전 납부할 세액까지입니다.';
+                showResult();
+            } catch (failure) {
+                hideResult();
+                error.textContent = failure.message;
+                error.hidden = false;
+                error.focus();
+            }
+        });
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
+        const invoiceForm = document.getElementById('invoiceCreditForm');
+        if (invoiceForm) bindInvoiceCredit(invoiceForm);
         const sincereForm = document.getElementById('sincereFilingForm');
         if (sincereForm) sincereForm.addEventListener('submit', calculateSincereFiling);
         const expenseForm = document.getElementById('expenseRateForm');

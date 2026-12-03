@@ -140,7 +140,35 @@
         };
     }
 
+    const INVOICE_CREDIT = Object.freeze({ perInvoice: 200, annualLimit: 1000000, priorSupplyLimit: 300000000 });
+
+    function calculateInvoiceCredit({ businessStage, priorSupply, invoiceCount, alreadyClaimed, payable }) {
+        const { perInvoice, annualLimit, priorSupplyLimit } = INVOICE_CREDIT;
+        if (!['new', 'continuing'].includes(businessStage)) throw new Error('개업 구분을 확인하세요.');
+        if (businessStage === 'continuing' && (!Number.isSafeInteger(priorSupply) || priorSupply < 0)) {
+            throw new Error('직전 연도 공급가액을 0원 이상의 정수로 입력하세요.');
+        }
+        if (!Number.isSafeInteger(invoiceCount) || invoiceCount < 0 || !Number.isSafeInteger(invoiceCount * perInvoice)) {
+            throw new Error('기한 내 전송한 발급 건수를 0 이상의 정수로 확인하세요.');
+        }
+        if (!Number.isSafeInteger(alreadyClaimed) || alreadyClaimed < 0 || alreadyClaimed > annualLimit) {
+            throw new Error('올해 이미 받은 발급세액공제액을 0원부터 100만 원 사이로 입력하세요.');
+        }
+        if (payable !== null && !Number.isSafeInteger(payable)) throw new Error('공제 직전 세액을 원 단위 정수로 입력하세요.');
+
+        const eligible = businessStage === 'new' || priorSupply < priorSupplyLimit;
+        const gross = eligible ? invoiceCount * perInvoice : 0;
+        const available = annualLimit - alreadyClaimed;
+        const beforeTaxLimit = Math.min(gross, available);
+        // A zero upper bound is conclusive even if the VAT return is still incomplete.
+        let applied = null;
+        if (beforeTaxLimit === 0) applied = 0;
+        else if (payable !== null) applied = Math.min(beforeTaxLimit, Math.max(0, payable));
+        return { eligible, gross, available, beforeTaxLimit, applied };
+    }
+
     global.BusinessComplianceMath = Object.freeze({
+        calculateInvoiceCredit,
         INDUSTRY_GROUPS,
         DEEMED_CREDIT_TYPES,
         determineSincereFilingEligibility,

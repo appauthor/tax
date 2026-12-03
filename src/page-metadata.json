@@ -201,7 +201,7 @@
         "attributes": {
           "type": "application/ld+json"
         },
-        "content": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"이용 안내\",\n  \"url\": \"https://www.taxyou.co.kr/about.html\",\n  \"description\": \"택스유 세금·금융 계산기와 순위·비교 도구의 선택 방법, 결과 저장·공유, 신고·신청 가이드에서 준비자료를 확인하는 방법을 안내합니다.\",\n  \"dateModified\": \"2026-12-01\",\n  \"inLanguage\": \"ko-KR\",\n  \"isPartOf\": {\n    \"@type\": \"WebSite\",\n    \"name\": \"TaxYou\",\n    \"url\": \"https://www.taxyou.co.kr/\",\n    \"alternateName\": [\n      \"택스유\",\n      \"통합 세금·금융 계산기\"\n    ]\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"앱틀리에(Apptelier)\"\n  }\n}"
+        "content": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"이용 안내\",\n  \"url\": \"https://www.taxyou.co.kr/about.html\",\n  \"description\": \"택스유 세금·금융 계산기와 순위·비교 도구의 선택 방법, 결과 저장·공유, 신고·신청 가이드에서 준비자료를 확인하는 방법을 안내합니다.\",\n  \"dateModified\": \"2026-12-03\",\n  \"inLanguage\": \"ko-KR\",\n  \"isPartOf\": {\n    \"@type\": \"WebSite\",\n    \"name\": \"TaxYou\",\n    \"url\": \"https://www.taxyou.co.kr/\",\n    \"alternateName\": [\n      \"택스유\",\n      \"통합 세금·금융 계산기\"\n    ]\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"앱틀리에(Apptelier)\"\n  }\n}"
       },
       {
         "tag": "link",
@@ -229,7 +229,7 @@
       "icon": null,
       "title": "이용 안내",
       "subtitle": "계산기 선택부터 결과 확인·저장, 신고와 신청 준비까지 순서대로 안내합니다.",
-      "notice": "내용 업데이트 2026년 12월 1일 · 계산·비교 결과는 선택한 조건과 공개 자료를 바탕으로 한 참고값입니다."
+      "notice": "내용 업데이트 2026년 12월 3일 · 계산·비교 결과는 선택한 조건과 공개 자료를 바탕으로 한 참고값입니다."
     },
     "contentMeta": "",
     "breadcrumb": [
@@ -8759,7 +8759,7 @@
       "subtitle": "세금, 주택자금과 대출 상환 조건을 목적별 계산기에서 간편하게 확인하세요.",
       "notice": "모든 결과는 입력 조건에 따른 참고용 예상값이며 실제 신고·대출 심사를 대신하지 않습니다."
     },
-    "contentMeta": "<div class=\"content-meta\"><span>운영: 앱틀리에(Apptelier)</span><span>최근 업데이트: 2026-12-01</span></div>",
+    "contentMeta": "<div class=\"content-meta\"><span>운영: 앱틀리에(Apptelier)</span><span>최근 업데이트: 2026-12-03</span></div>",
     "breadcrumb": [
 
     ],
@@ -36606,7 +36606,7 @@
         "attributes": {
           "type": "application/ld+json"
         },
-        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"전자세금계산서 홈택스 발급 방법\",\"name\":\"전자세금계산서 홈택스 발급 방법\",\"description\":\"홈택스에서 전자세금계산서 건별 발급을 할 때 거래처 사업자등록번호, 공급가액·세액과 작성일자를 확인하고 발급·국세청 전송내역을 조회하는 방법입니다.\",\"url\":\"https://www.taxyou.co.kr/electronic-tax-invoice-issuance-guide.html\",\"mainEntityOfPage\":\"https://www.taxyou.co.kr/electronic-tax-invoice-issuance-guide.html\",\"inLanguage\":\"ko-KR\",\"datePublished\":\"2026-11-19\",\"dateModified\":\"2026-11-19\",\"image\":\"https://www.taxyou.co.kr/images/og/electronic-tax-invoice-issuance-guide.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"앱틀리에 편집팀\",\"url\":\"https://www.taxyou.co.kr/author.html\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"앱틀리에(Apptelier)\"}}"
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"전자세금계산서 홈택스 발급 방법\",\"name\":\"전자세금계산서 홈택스 발급 방법\",\"description\":\"홈택스에서 전자세금계산서 건별 발급을 할 때 거래처 사업자등록번호, 공급가액·세액과 작성일자를 확인하고 발급·국세청 전송내역을 조회하는 방법입니다.\",\"url\":\"https://www.taxyou.co.kr/electronic-tax-invoice-issuance-guide.html\",\"mainEntityOfPage\":\"https://www.taxyou.co.kr/electronic-tax-invoice-issuance-guide.html\",\"inLanguage\":\"ko-KR\",\"datePublished\":\"2026-11-19\",\"dateModified\":\"2026-12-03\",\"image\":\"https://www.taxyou.co.kr/images/og/electronic-tax-invoice-issuance-guide.png\",\"author\":{\"@type\":\"Organization\",\"name\":\"앱틀리에 편집팀\",\"url\":\"https://www.taxyou.co.kr/author.html\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"앱틀리에(Apptelier)\"}}"
       },
       {
         "tag": "link",
@@ -45078,6 +45078,300 @@
         "tag": "script",
         "attributes": {
           "src": "scripts/published-rank-pages.js?v=20261201"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/export-report.js?v=20261118-report-loading"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/calculator-page.js"
+        },
+        "content": ""
+      }
+    ]
+  },
+  "e-invoice-tax-credit-calculator.html": {
+    "htmlAttributes": {
+      "lang": "ko"
+    },
+    "bodyAttributes": {
+      "data-calculator": "e-invoice-tax-credit-calculator",
+      "class": "static-finance-page"
+    },
+    "mainAttributes": {
+      "class": "container"
+    },
+    "head": [
+      {
+        "tag": "script",
+        "attributes": {
+          "async": true,
+          "src": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407866838876740",
+          "crossorigin": "anonymous"
+        },
+        "content": ""
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "charset": "UTF-8"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "google-adsense-account",
+          "content": "ca-pub-2407866838876740"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "shortcut icon",
+          "href": "https://www.taxyou.co.kr/favicon.ico"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image",
+          "content": "https://www.taxyou.co.kr/images/og/e-invoice-tax-credit-calculator.png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:type",
+          "content": "image/png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:width",
+          "content": "512"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:height",
+          "content": "512"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:image:alt",
+          "content": "전자세금계산서를 발급하는 노트북과 확인 표시, 공제액을 계산하는 계산기"
+        }
+      },
+      {
+        "tag": "title",
+        "content": "전자세금계산서 발급세액공제 계산기 | 건당 200원·연간 한도 - TaxYou"
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "description",
+          "content": "개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "author",
+          "content": "앱틀리에 편집팀"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "robots",
+          "content": "index, follow"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "theme-color",
+          "content": "#ffffff"
+        }
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "canonical",
+          "href": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:type",
+          "content": "website"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:locale",
+          "content": "ko_KR"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:site_name",
+          "content": "TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:title",
+          "content": "전자세금계산서 발급세액공제 계산기 | 건당 200원·연간 한도 - TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:description",
+          "content": "개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다."
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "property": "og:url",
+          "content": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:card",
+          "content": "summary"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:title",
+          "content": "전자세금계산서 발급세액공제 계산기 | 건당 200원·연간 한도 - TaxYou"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:description",
+          "content": "개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다."
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "defer": true,
+          "src": "https://unpkg.com/lucide@1.75.0/dist/umd/lucide.min.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "link",
+        "attributes": {
+          "rel": "stylesheet",
+          "href": "style.css?v=20260817-ui-consistency"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:image",
+          "content": "https://www.taxyou.co.kr/images/og/e-invoice-tax-credit-calculator.png"
+        }
+      },
+      {
+        "tag": "meta",
+        "attributes": {
+          "name": "twitter:image:alt",
+          "content": "전자세금계산서를 발급하는 노트북과 확인 표시, 공제액을 계산하는 계산기"
+        }
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "type": "application/ld+json"
+        },
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"전자세금계산서 발급세액공제 계산기\",\"url\":\"https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html\",\"description\":\"개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다.\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"All\",\"inLanguage\":\"ko-KR\",\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"isAccessibleForFree\":true,\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"KRW\"},\"image\":\"https://www.taxyou.co.kr/images/og/e-invoice-tax-credit-calculator.png\"}"
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "type": "application/ld+json"
+        },
+        "content": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"TaxYou\",\"item\":\"https://www.taxyou.co.kr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"세금 계산기\",\"item\":\"https://www.taxyou.co.kr/#calculatorMenu\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"사업자 세금\",\"item\":\"https://www.taxyou.co.kr/#businessTaxCalculators\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"전자세금계산서 발급세액공제 계산기\",\"item\":\"https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html\"}]}"
+      }
+    ],
+    "header": {
+      "icon": "receipt-text",
+      "title": "전자세금계산서 발급세액공제 계산기",
+      "subtitle": "전자세금계산서를 발급한 건수로 이번 신고에서 줄어드는 부가세를 확인하세요.",
+      "notice": "2026년 발급분 · 단일 사업장 개인 일반과세자 기준"
+    },
+    "contentMeta": "<div class=\"content-meta\"><span>작성: <a href=\"author.html\">앱틀리에 편집팀</a></span><span>최근 검토: 2026-12-03</span></div>",
+    "breadcrumb": [
+      {
+        "href": "./",
+        "label": "TaxYou"
+      },
+      {
+        "href": "./#calculatorMenu",
+        "label": "세금 계산기"
+      },
+      {
+        "href": "./#businessTaxCalculators",
+        "label": "사업자 세금"
+      },
+      {
+        "label": "전자세금계산서 발급세액공제 계산기"
+      }
+    ],
+    "footer": {
+      "note": "© 앱틀리에(Apptelier)"
+    },
+    "tail": [
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/common.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/business-compliance-math.js"
+        },
+        "content": ""
+      },
+      {
+        "tag": "script",
+        "attributes": {
+          "src": "scripts/business-compliance-calculators.js"
         },
         "content": ""
       },

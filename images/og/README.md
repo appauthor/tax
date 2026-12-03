@@ -403,3 +403,11 @@ Built-in image_gen generation; delivered as 512×512 PNG. Korean headline inspec
 ```text
 Use case: stylized-concept. Asset type: unique TaxYou Korean financial calculator OG thumbnail, square 1:1 for final 512x512. Premium editorial 3D illustration, tactile warm ivory ceramic and folded paper, deep ink navy and restrained amber, soft studio light, crisp silhouettes, generous safe margins, exceptionally clear at thumbnail size. Upper third has large perfectly legible Korean sans-serif headline exactly as specified in two lines. Objects arranged lower two thirds. No other text, numerals, years, rates, brands, logos, watermark, fine print or official certification. Text exactly: "건강보험" then "피부양자". Subject: an elegant ivory family-tree sculpture with two parent silhouettes, a protective navy shield behind it, and two small folded income and property documents on an amber balance beam, plus an ivory calculator. Depict checking family dependent eligibility against income and property, no official approval stamp. Deep navy backdrop.
 ```
+
+### e-invoice-tax-credit-calculator — 2026-12-03
+
+TaxYou 전용 512×512 PNG. 생성 프롬프트:
+
+```text
+Square TaxYou Open Graph artwork. Deep ink navy background, ivory and amber tactile editorial still life. Upper third: bold legible Korean headline exactly two lines, ‘전자세금계산서’ then ‘발급세액공제’. Lower two thirds: an ivory folded invoice emerging from a navy computer screen beside a small amber checkmark and an ivory calculation keypad. Generous margins. No other text, numbers, logos or watermark.
+```

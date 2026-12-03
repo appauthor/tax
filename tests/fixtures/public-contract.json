@@ -42,6 +42,7 @@
     "dividend-calculator.html": "https://www.taxyou.co.kr/dividend-calculator.html",
     "dsr-calculator.html": "https://www.taxyou.co.kr/dsr-calculator.html",
     "dti-calculator.html": "https://www.taxyou.co.kr/dti-calculator.html",
+    "e-invoice-tax-credit-calculator.html": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html",
     "early-repayment-fee-calculator.html": "https://www.taxyou.co.kr/early-repayment-fee-calculator.html",
     "earned-income-credit-application-guide.html": "https://www.taxyou.co.kr/earned-income-credit-application-guide.html",
     "earned-income-credit-calculator.html": "https://www.taxyou.co.kr/earned-income-credit-calculator.html",
@@ -169,7 +170,7 @@
   "sitemap": [
     {
       "url": "https://www.taxyou.co.kr/",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-03",
       "changefreq": "weekly",
       "priority": "1.0"
     },
@@ -463,7 +464,7 @@
     },
     {
       "url": "https://www.taxyou.co.kr/about.html",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-03",
       "changefreq": "monthly",
       "priority": "0.7"
     },
@@ -963,7 +964,7 @@
     },
     {
       "url": "https://www.taxyou.co.kr/electronic-tax-invoice-issuance-guide.html",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-12-03",
       "changefreq": "monthly",
       "priority": "0.8"
     },
@@ -1146,6 +1147,12 @@
       "lastmod": "2026-12-01",
       "changefreq": "monthly",
       "priority": "0.8"
+    },
+    {
+      "url": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html",
+      "lastmod": "2026-12-03",
+      "changefreq": "monthly",
+      "priority": "0.8"
     }
   ],
   "rss": {
@@ -1154,10 +1161,18 @@
       "link": "https://www.taxyou.co.kr/",
       "description": "세금·금융 계산기 신규 기능과 부동산, 대출, 금융·투자·연금, 증여·상속 관련 업데이트를 전합니다.",
       "language": "ko-KR",
-      "lastBuildDate": "Tue, 01 Dec 2026 00:00:00 +0900",
+      "lastBuildDate": "Thu, 03 Dec 2026 00:00:00 +0900",
       "self": "https://www.taxyou.co.kr/rss.xml"
     },
     "items": [
+      {
+        "title": "전자세금계산서 발급세액공제 계산기",
+        "link": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html",
+        "guid": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html",
+        "description": "개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다.",
+        "pubDate": "Thu, 03 Dec 2026 00:00:00 +0900",
+        "category": "사업자 세금"
+      },
       {
         "title": "시도별 주택구입부담지수(K-HAI) 순위",
         "link": "https://www.taxyou.co.kr/regional-housing-affordability-rank.html",

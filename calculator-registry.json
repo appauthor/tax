@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "siteOrigin": "https://www.taxyou.co.kr",
-  "reviewedAt": "2026-12-01",
+  "reviewedAt": "2026-12-03",
   "hubs": [
     {
       "file": "index.html",
@@ -332,6 +332,12 @@
           "name": "부가세 계산기",
           "icon": "receipt-text",
           "description": "공급가액·부가세·합계금액을 10% 세율로 계산하고 역산과 원 미만 표시 방식을 확인합니다."
+        },
+        {
+          "file": "e-invoice-tax-credit-calculator.html",
+          "name": "전자세금계산서 발급세액공제 계산기",
+          "icon": "receipt-text",
+          "description": "개인 일반과세자의 전자세금계산서 발급 건수로 부가세 공제액을 계산하세요. 신규 개업 여부, 직전 연도 공급가액, 연간 100만 원 한도와 공제 직전 납부세액을 반영합니다."
         },
         {
           "file": "closure-residual-vat-calculator.html",

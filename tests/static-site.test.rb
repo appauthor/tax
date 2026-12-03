@@ -372,7 +372,7 @@ blog_source = File.read(File.join(ROOT, 'blog.html'))
   errors << "blog.html: missing section #{section_id}" unless blog_source.include?(%(id="#{section_id}"))
 end
 content_hub_updates = {
-  'about.html' => ['2026-12-01', '2026년 12월 1일'],
+  'about.html' => ['2026-12-03', '2026년 12월 3일'],
   'guide.html' => ['2026-11-19', '2026년 11월 19일'],
   'blog.html' => ['2026-11-19', '2026년 11월 19일']
 }

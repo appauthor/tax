@@ -230,6 +230,26 @@ assert.equal(BusinessComplianceMath.determineExpenseRate({ industryGroup: 'group
 assert.equal(BusinessComplianceMath.determineExpenseRate({ industryGroup: 'group1', isNewBusiness: true, currentRevenue: 1, isProfessional: true }).rateType, 'standard');
 assert.throws(() => BusinessComplianceMath.determineExpenseRate({ industryGroup: 'group1', currentRevenue: -1 }), /non-negative/);
 
+const invoiceExample = { businessStage: 'continuing', priorSupply: 299999999, invoiceCount: 120, alreadyClaimed: 0, payable: 50000 };
+const invoiceCredit = changes => BusinessComplianceMath.calculateInvoiceCredit({ ...invoiceExample, ...changes });
+assert.equal(invoiceCredit({}).applied, 24000);
+assert.equal(invoiceCredit({ priorSupply: 300000000 }).applied, 0);
+assert.equal(invoiceCredit({ businessStage: 'new', priorSupply: null }).applied, 24000);
+assert.equal(invoiceCredit({ alreadyClaimed: 990000 }).applied, 10000);
+assert.equal(invoiceCredit({ payable: 15000 }).applied, 15000);
+assert.equal(invoiceCredit({ payable: -300 }).applied, 0);
+assert.equal(invoiceCredit({ payable: 0 }).applied, 0);
+assert.equal(invoiceCredit({ payable: null }).applied, null);
+assert.equal(invoiceCredit({ payable: null }).beforeTaxLimit, 24000);
+assert.equal(invoiceCredit({ payable: null, invoiceCount: 0 }).applied, 0);
+assert.equal(invoiceCredit({ payable: null, alreadyClaimed: 1000000 }).applied, 0);
+assert.equal(invoiceCredit({ invoiceCount: 5000, payable: 2000000 }).applied, 1000000);
+assert.equal(invoiceCredit({ invoiceCount: 5001, payable: 2000000 }).applied, 1000000);
+for (const invalid of [{ priorSupply: null }, { invoiceCount: -1 }, { invoiceCount: 1.5 }, { invoiceCount: NaN },
+    { invoiceCount: Number.MAX_SAFE_INTEGER }, { alreadyClaimed: 1000001 }, { alreadyClaimed: -1 }, { payable: 0.5 }]) {
+    assert.throws(() => invoiceCredit(invalid));
+}
+
 const restaurantCredit = BusinessComplianceMath.calculateDeemedInputTaxCredit({ creditType: 'restaurantIndividual', taxableBase: 100000000, exemptPurchaseAmount: 60000000 });
 assert.equal(restaurantCredit.numerator, 9);
 assert.equal(restaurantCredit.denominator, 109);
