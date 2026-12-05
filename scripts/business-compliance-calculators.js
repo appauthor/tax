@@ -155,7 +155,82 @@
         });
     }
 
+    function bindBookkeepingPenalty(form) {
+        const filing = form.elements.namedItem('bookkeepingFiling');
+        const error = document.getElementById('bookkeepingError');
+        const readWon = id => form.elements.namedItem(id).value === '' ? NaN : getMoneyValue(id);
+        const groups = [...form.querySelectorAll('[data-bookkeeping-field]')];
+
+        function syncForm() {
+            const exemption = BusinessComplianceMath.bookkeepingExemption(filing.value, readWon('bookkeepingPriorRevenue'));
+            const visible = { prior: filing.value === 'simple', base: !exemption, compare: filing.value === 'double-compare' };
+            for (const group of groups) {
+                const show = visible[group.dataset.bookkeepingField];
+                group.classList.toggle('is-hidden', !show);
+                group.querySelector('input').disabled = !show;
+            }
+            error.hidden = true;
+            error.textContent = '';
+        }
+
+        syncForm();
+        form.addEventListener('input', syncForm);
+        form.addEventListener('change', syncForm);
+        form.addEventListener('submit', event => {
+            event.preventDefault();
+            const priorRevenue = readWon('bookkeepingPriorRevenue');
+            const assessedTax = readWon('bookkeepingAssessedTax');
+            const totalIncome = readWon('bookkeepingTotalIncome');
+            const unrecordedIncome = readWon('bookkeepingUnrecordedIncome');
+            const nonfilingTax = readWon('bookkeepingNonfilingTax');
+            const currentRevenue = readWon('bookkeepingCurrentRevenue');
+            let result;
+            try {
+                result = BusinessComplianceMath.calculateBookkeepingPenalty({
+                    filingCase: filing.value, priorRevenue, assessedTax, totalIncome, unrecordedIncome,
+                    nonfilingTax, currentRevenue
+                });
+            } catch (failure) {
+                hideResult();
+                error.textContent = failure.message;
+                error.hidden = false;
+                error.focus();
+                return;
+            }
+            updateReportHeaders('INCOME TAX', '2026년 귀속 무기장가산세');
+            document.getElementById('captureArea').dataset.pdfCompression = 'FAST';
+            const rows = [];
+            if (filing.value === 'simple') rows.push(['2025년 사업 수입금액', formatWon(priorRevenue)]);
+            if (result.exemption) {
+                rows.push(['무기장가산세 제외 사유', result.exemption]);
+            } else {
+                rows.push(['종합소득산출세액', formatWon(assessedTax)],
+                    ['종합소득금액', formatWon(totalIncome)],
+                    ['미기장·미달기장 소득금액', formatWon(unrecordedIncome)],
+                    ['적용 소득 비율', result.share === null ? '해당 없음' : formatRate(result.share)],
+                    ['무기장가산세', formatWon(result.bookkeeping)]);
+            }
+            if (result.nonfiling !== undefined) {
+                rows.push(['무신고납부세액 × 20%', formatWon(result.taxComponent)],
+                    ['총수입금액 × 0.07%', formatWon(result.revenueComponent)],
+                    ['일반 무신고가산세', formatWon(result.nonfiling)],
+                    ['적용 유형', result.appliesNonfiling ? '일반 무신고가산세' : '무기장가산세']);
+            }
+            document.getElementById('resultTableBody').innerHTML = rows.map(([label, value]) =>
+                `<tr><td>${label}</td><td class="text-right">${value}</td></tr>`).join('') +
+                `<tr class="total-row"><td>예상 가산세</td><td class="text-right">${formatWon(result.applied)}</td></tr>`;
+            const cap = result.limited && result.share === 1 ? '미기장 소득 비율은 최대 100%를 적용했습니다. ' : '';
+            document.getElementById('resultNotice').textContent = `${cap}국세 기준입니다. 과소신고, 납부지연, 부정 무신고, 가산세 감면과 지방소득세는 별도로 확인하세요.`;
+            document.getElementById('formulaContent').textContent = result.exemption
+                ? '소득세법 시행령 제147조 및 제132조 제4항의 소규모사업자 제외 기준을 적용했습니다.'
+                : '종합소득산출세액 × 미기장·미달기장 소득 비율 × 20%. 복식부기 무신고 비교에서는 두 가산세 중 큰 금액을 적용하며, 같으면 일반 무신고가산세를 적용합니다.';
+            showResult();
+        });
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
+        const bookkeepingForm = document.getElementById('bookkeepingPenaltyForm');
+        if (bookkeepingForm) bindBookkeepingPenalty(bookkeepingForm);
         const invoiceForm = document.getElementById('invoiceCreditForm');
         if (invoiceForm) bindInvoiceCredit(invoiceForm);
         const sincereForm = document.getElementById('sincereFilingForm');

@@ -5,8 +5,16 @@
     <link>https://www.taxyou.co.kr/</link>
     <description>세금·금융 계산기 신규 기능과 부동산, 대출, 금융·투자·연금, 증여·상속 관련 업데이트를 전합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.taxyou.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>무기장가산세 계산기</title>
+      <link>https://www.taxyou.co.kr/bookkeeping-penalty-calculator.html</link>
+      <guid isPermaLink="true">https://www.taxyou.co.kr/bookkeeping-penalty-calculator.html</guid>
+      <description>2026년 종합소득세 무기장가산세를 계산하세요. 소득 비율에 따른 20% 산식, 간편장부대상자의 4,800만 원 미만 예외, 복식부기의 일반 무신고가산세 비교를 반영합니다.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <category>사업자 세금</category>
+    </item>
     <item>
       <title>전자세금계산서 발급세액공제 계산기</title>
       <link>https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html</link>

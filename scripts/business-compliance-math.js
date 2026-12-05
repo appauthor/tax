@@ -167,7 +167,72 @@
         return { eligible, gross, available, beforeTaxLimit, applied };
     }
 
+    const BOOKKEEPING_EXEMPT_REVENUE = 48000000;
+    const BOOKKEEPING_PENALTY_PERCENT = 20n;
+    const NONFILING_REVENUE_PER_TEN_THOUSAND = 7n;
+
+    function bookkeepingExemption(filingCase, priorRevenue) {
+        if (filingCase === 'simple-new') return '2026년 신규 개업 간편장부대상자';
+        if (filingCase === 'year-end-only') return '법 제73조 제1항 제4호 적용 대상';
+        if (filingCase === 'simple' && Number.isSafeInteger(priorRevenue)
+            && priorRevenue >= 0 && priorRevenue < BOOKKEEPING_EXEMPT_REVENUE) {
+            return '2025년 사업 수입금액이 4,800만 원 미만';
+        }
+        return '';
+    }
+
+    function calculateBookkeepingPenalty({ filingCase, priorRevenue, assessedTax, totalIncome, unrecordedIncome,
+        nonfilingTax, currentRevenue }) {
+        if (!['simple', 'simple-new', 'year-end-only', 'standard', 'double-compare'].includes(filingCase)) {
+            throw new RangeError('신고·기장 구분을 선택하세요.');
+        }
+        function checkWon(value, label) {
+            if (!Number.isSafeInteger(value) || value < 0) {
+                throw new RangeError(`${label}을(를) 0원 이상의 원 단위 정수로 확인하세요.`);
+            }
+        }
+        if (filingCase === 'simple') checkWon(priorRevenue, '2025년 사업 수입금액');
+        const exemption = bookkeepingExemption(filingCase, priorRevenue);
+        if (exemption) return { exemption, applied: 0 };
+
+        checkWon(assessedTax, '종합소득산출세액');
+        checkWon(totalIncome, '종합소득금액');
+        checkWon(unrecordedIncome, '미기장·미달기장 소득금액');
+        if (!totalIncome && assessedTax) {
+            throw new RangeError('종합소득금액이 0원이면 산출세액도 0원인지 확인하세요.');
+        }
+
+        const recognizedIncome = Math.min(unrecordedIncome, totalIncome);
+        // Compare exact fractions first. Truncate only the displayed won amounts.
+        const ratioDenominator = BigInt(totalIncome || 1);
+        const perTenThousand = 10000n;
+        const penaltyRateUnits = BOOKKEEPING_PENALTY_PERCENT * 100n;
+        const bookkeepingUnits = BigInt(assessedTax) * BigInt(recognizedIncome) * penaltyRateUnits;
+        const bookkeeping = Number(bookkeepingUnits / (ratioDenominator * perTenThousand));
+        const result = {
+            exemption, bookkeeping, applied: bookkeeping,
+            share: totalIncome ? recognizedIncome / totalIncome : null, limited: unrecordedIncome > totalIncome
+        };
+        if (filingCase !== 'double-compare') return result;
+
+        checkWon(nonfilingTax, '무신고납부세액');
+        checkWon(currentRevenue, '2026년 사업 총수입금액');
+        const taxUnits = BigInt(nonfilingTax) * penaltyRateUnits;
+        const revenueUnits = BigInt(currentRevenue) * NONFILING_REVENUE_PER_TEN_THOUSAND;
+        const nonfilingUnits = taxUnits > revenueUnits ? taxUnits : revenueUnits;
+        const nonfiling = Number(nonfilingUnits / perTenThousand);
+        const appliesNonfiling = nonfilingUnits * ratioDenominator >= bookkeepingUnits;
+        return {
+            ...result, nonfiling, appliesNonfiling,
+            taxComponent: Number(taxUnits / perTenThousand),
+            revenueComponent: Number(revenueUnits / perTenThousand),
+            applied: appliesNonfiling ? nonfiling : bookkeeping
+        };
+    }
+
     global.BusinessComplianceMath = Object.freeze({
+        bookkeepingExemption,
+        calculateBookkeepingPenalty,
         calculateInvoiceCredit,
         INDUSTRY_GROUPS,
         DEEMED_CREDIT_TYPES,

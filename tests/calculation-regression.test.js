@@ -230,6 +230,30 @@ assert.equal(BusinessComplianceMath.determineExpenseRate({ industryGroup: 'group
 assert.equal(BusinessComplianceMath.determineExpenseRate({ industryGroup: 'group1', isNewBusiness: true, currentRevenue: 1, isProfessional: true }).rateType, 'standard');
 assert.throws(() => BusinessComplianceMath.determineExpenseRate({ industryGroup: 'group1', currentRevenue: -1 }), /non-negative/);
 
+const bookkeepingExample = {
+    filingCase: 'simple', priorRevenue: 48000000, assessedTax: 2000000, totalIncome: 40000000,
+    unrecordedIncome: 10000000, nonfilingTax: 300000, currentRevenue: 200000000
+};
+const bookkeepingPenalty = changes => BusinessComplianceMath.calculateBookkeepingPenalty({ ...bookkeepingExample, ...changes });
+assert.equal(bookkeepingPenalty({}).applied, 100000);
+assert.equal(bookkeepingPenalty({ priorRevenue: 47999999, assessedTax: NaN }).applied, 0);
+assert.ok(bookkeepingPenalty({ filingCase: 'simple-new', priorRevenue: NaN }).exemption);
+assert.ok(bookkeepingPenalty({ filingCase: 'year-end-only' }).exemption);
+assert.equal(bookkeepingPenalty({ unrecordedIncome: 50000000 }).applied, 400000);
+assert.equal(bookkeepingPenalty({ unrecordedIncome: 0 }).applied, 0);
+assert.equal(bookkeepingPenalty({ totalIncome: 0, assessedTax: 0 }).applied, 0);
+assert.equal(bookkeepingPenalty({ filingCase: 'standard', assessedTax: 3 }).applied, 0);
+const compared = bookkeepingPenalty({ filingCase: 'double-compare' });
+assert.deepEqual([compared.taxComponent, compared.revenueComponent, compared.applied], [60000, 140000, 140000]);
+assert.equal(bookkeepingPenalty({ filingCase: 'double-compare', currentRevenue: 0 }).appliesNonfiling, false);
+assert.equal(bookkeepingPenalty({ filingCase: 'double-compare', currentRevenue: 0, nonfilingTax: 500000 }).appliesNonfiling, true);
+assert.equal(bookkeepingPenalty({ filingCase: 'double-compare', currentRevenue: 0, assessedTax: 2000001, nonfilingTax: 500000 }).appliesNonfiling, false);
+assert.equal(bookkeepingPenalty({ filingCase: 'double-compare', assessedTax: 0, nonfilingTax: 0 }).applied, 140000);
+assert.throws(() => bookkeepingPenalty({ totalIncome: 0 }), /산출세액/);
+assert.throws(() => bookkeepingPenalty({ priorRevenue: NaN }), /수입금액/);
+assert.throws(() => bookkeepingPenalty({ unrecordedIncome: -1 }), /미달기장/);
+assert.throws(() => bookkeepingPenalty({ filingCase: 'double-compare', nonfilingTax: 0.5 }), /무신고납부세액/);
+
 const invoiceExample = { businessStage: 'continuing', priorSupply: 299999999, invoiceCount: 120, alreadyClaimed: 0, payable: 50000 };
 const invoiceCredit = changes => BusinessComplianceMath.calculateInvoiceCredit({ ...invoiceExample, ...changes });
 assert.equal(invoiceCredit({}).applied, 24000);

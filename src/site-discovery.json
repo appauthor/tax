@@ -2,7 +2,7 @@
   "sitemap": [
     {
       "url": "https://www.taxyou.co.kr/",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-05",
       "changefreq": "weekly",
       "priority": "1.0"
     },
@@ -297,7 +297,7 @@
     },
     {
       "url": "https://www.taxyou.co.kr/about.html",
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-05",
       "changefreq": "monthly",
       "priority": "0.7"
     },
@@ -1006,6 +1006,12 @@
       "lastmod": "2026-12-03",
       "changefreq": "monthly",
       "priority": "0.8"
+    },
+    {
+      "url": "https://www.taxyou.co.kr/bookkeeping-penalty-calculator.html",
+      "lastmod": "2026-12-05",
+      "changefreq": "monthly",
+      "priority": "0.8"
     }
   ],
   "rss": {
@@ -1014,10 +1020,18 @@
       "link": "https://www.taxyou.co.kr/",
       "description": "세금·금융 계산기 신규 기능과 부동산, 대출, 금융·투자·연금, 증여·상속 관련 업데이트를 전합니다.",
       "language": "ko-KR",
-      "lastBuildDate": "Thu, 03 Dec 2026 00:00:00 +0900",
+      "lastBuildDate": "Sat, 05 Dec 2026 00:00:00 +0900",
       "self": "https://www.taxyou.co.kr/rss.xml"
     },
     "items": [
+      {
+        "title": "무기장가산세 계산기",
+        "link": "https://www.taxyou.co.kr/bookkeeping-penalty-calculator.html",
+        "guid": "https://www.taxyou.co.kr/bookkeeping-penalty-calculator.html",
+        "description": "2026년 종합소득세 무기장가산세를 계산하세요. 소득 비율에 따른 20% 산식, 간편장부대상자의 4,800만 원 미만 예외, 복식부기의 일반 무신고가산세 비교를 반영합니다.",
+        "pubDate": "Sat, 05 Dec 2026 00:00:00 +0900",
+        "category": "사업자 세금"
+      },
       {
         "title": "전자세금계산서 발급세액공제 계산기",
         "link": "https://www.taxyou.co.kr/e-invoice-tax-credit-calculator.html",

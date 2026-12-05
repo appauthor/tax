@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "siteOrigin": "https://www.taxyou.co.kr",
-  "reviewedAt": "2026-12-03",
+  "reviewedAt": "2026-12-05",
   "hubs": [
     {
       "file": "index.html",
@@ -380,6 +380,12 @@
           "name": "단순·기준경비율 판정 계산기",
           "icon": "book-open-check",
           "description": "신규·계속사업자 여부와 업종별 수입금액으로 추계신고 적용 경비율 대상을 판정합니다."
+        },
+        {
+          "file": "bookkeeping-penalty-calculator.html",
+          "name": "무기장가산세 계산기",
+          "icon": "book-open-check",
+          "description": "2026년 종합소득세 무기장가산세를 계산하세요. 소득 비율에 따른 20% 산식, 간편장부대상자의 4,800만 원 미만 예외, 복식부기의 일반 무신고가산세 비교를 반영합니다."
         },
         {
           "file": "sincere-filing-verification-calculator.html",

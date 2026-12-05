@@ -411,3 +411,11 @@ TaxYou 전용 512×512 PNG. 생성 프롬프트:
 ```text
 Square TaxYou Open Graph artwork. Deep ink navy background, ivory and amber tactile editorial still life. Upper third: bold legible Korean headline exactly two lines, ‘전자세금계산서’ then ‘발급세액공제’. Lower two thirds: an ivory folded invoice emerging from a navy computer screen beside a small amber checkmark and an ivory calculation keypad. Generous margins. No other text, numbers, logos or watermark.
 ```
+
+### bookkeeping-penalty-calculator — 2026-12-05
+
+TaxYou 전용 512×512 PNG 생성 프롬프트.
+
+```text
+Square TaxYou Open Graph artwork, deep ink navy background, warm ivory and restrained amber editorial colors, premium tactile 3D still life. Upper third has a large readable Korean headline in exactly two lines: ‘무기장가산세’ then ‘계산기’. In the lower two thirds, an open ivory bookkeeping ledger has an empty row indicated by an amber outlined rectangle, with a small navy calculator and folded accounting slip beside it. Large safe margins. No other text, numbers, year, rates, logos or watermark.
+```
